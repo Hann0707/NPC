@@ -1,0 +1,13 @@
+{
+    "parameters": "/home/utg/ysyx-workbench/NPC/ws_0001/home/parameters.json",
+    "flow": "/home/utg/ysyx-workbench/NPC/ws_0001/home/flow.json",
+    "layout": "/home/utg/ysyx-workbench/NPC/ws_0001/Harden_ecc/output/NPC_standalone_Harden.png",
+    "checklist": "/home/utg/ysyx-workbench/NPC/ws_0001/home/checklist.json",
+    "metrics": {
+        "instances dist.": "/home/utg/ysyx-workbench/NPC/ws_0001/filler_ecc/feature/filler.db.inst_dist.png",
+        "pin dist.": "/home/utg/ysyx-workbench/NPC/ws_0001/filler_ecc/feature/filler.db.pin_dist.png",
+        "layer via dist.": "/home/utg/ysyx-workbench/NPC/ws_0001/filler_ecc/feature/filler.db.layer_via_dist.png",
+        "layer wire dist.": "/home/utg/ysyx-workbench/NPC/ws_0001/filler_ecc/feature/filler.db.layer_wire_dist.png",
+        "drc dist.": "/home/utg/ysyx-workbench/NPC/ws_0001/drc_ecc/analysis/drc_statis.png"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "path": "/home/utg/ysyx-workbench/NPC/ws_0001/fixFanout_ecc/subflow.json",
+    "steps": [
+        {
+            "name": "load data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {}
+        },
+        {
+            "name": "set clock net",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {}
+        },
+        {
+            "name": "run net optimization",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.23,
+            "info": {}
+        },
+        {
+            "name": "save data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 60.898,
+            "info": {}
+        },
+        {
+            "name": "analysis",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {
+                "instance": 5466
+            }
+        }
+    ]
+}

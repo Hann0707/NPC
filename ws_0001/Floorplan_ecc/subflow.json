@@ -1,0 +1,70 @@
+{
+    "path": "/home/utg/ysyx-workbench/NPC/ws_0001/Floorplan_ecc/subflow.json",
+    "steps": [
+        {
+            "name": "load data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {}
+        },
+        {
+            "name": "init floorplan",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 8.547,
+            "info": {}
+        },
+        {
+            "name": "create tracks",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 10.184,
+            "info": {}
+        },
+        {
+            "name": "place io pins",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 10.184,
+            "info": {}
+        },
+        {
+            "name": "tap cell",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 10.184,
+            "info": {}
+        },
+        {
+            "name": "PDN",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 10.184,
+            "info": {}
+        },
+        {
+            "name": "set clock net",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 11.207,
+            "info": {}
+        },
+        {
+            "name": "save data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 169.727,
+            "info": {}
+        },
+        {
+            "name": "analysis",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {
+                "instance": 5356
+            }
+        }
+    ]
+}

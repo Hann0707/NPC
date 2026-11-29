@@ -1,0 +1,19 @@
+{
+    "path": "/home/utg/ysyx-workbench/NPC/ws_0001/Harden_ecc/subflow.json",
+    "steps": [
+        {
+            "name": "load data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {}
+        },
+        {
+            "name": "run harden",
+            "state": "Success",
+            "runtime": "0:0:13",
+            "peak memory (mb)": 0,
+            "info": {}
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "ConfigPath": {
+        "idb_path": "/home/utg/ysyx-workbench/NPC/ws_0001/config/db_ecc.json",
+        "ifp_path": "/home/utg/ysyx-workbench/NPC/ws_0001/config/floorplan_ecc.json",
+        "irt_path": "/home/utg/ysyx-workbench/NPC/ws_0001/config/route_ecc.json",
+        "idrc_path": "/home/utg/ysyx-workbench/NPC/ws_0001/config/drc_ecc.json",
+        "icts_path": "/home/utg/ysyx-workbench/NPC/ws_0001/config/cts_ecc.json"
+    }
+}

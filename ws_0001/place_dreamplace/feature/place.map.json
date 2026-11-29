@@ -1,0 +1,93 @@
+{
+    "Congestion": {
+        "map": {
+            "egr": {
+                "horizontal": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_horizontal_overflow.csv",
+                "union": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_union_overflow.csv",
+                "vertical": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_vertical_overflow.csv"
+            },
+            "lutrudy": {
+                "horizontal": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_horizontal.csv",
+                "union": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_union.csv",
+                "vertical": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_vertical.csv"
+            },
+            "rudy": {
+                "horizontal": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_horizontal.csv",
+                "union": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_union.csv",
+                "vertical": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_vertical.csv"
+            }
+        },
+        "overflow": {
+            "max": {
+                "horizontal": 9,
+                "union": 16,
+                "vertical": 16
+            },
+            "top_average": {
+                "horizontal": 31.500001907348633,
+                "union": 309.125,
+                "vertical": 293.7250061035156
+            },
+            "total": {
+                "horizontal": 126,
+                "union": 1722,
+                "vertical": 1596
+            }
+        },
+        "utilization": {
+            "lutrudy": {
+                "max": {
+                    "horizontal": 0.0049749999307096004,
+                    "union": 0.00867099966853857,
+                    "vertical": 0.003984999842941761
+                },
+                "top_average": {
+                    "horizontal": 0.017071574926376343,
+                    "union": 0.0312274731695652,
+                    "vertical": 0.01463179849088192
+                }
+            },
+            "rudy": {
+                "max": {
+                    "horizontal": 0.003944000229239464,
+                    "union": 0.006864999886602163,
+                    "vertical": 0.003218000056222081
+                },
+                "top_average": {
+                    "horizontal": 0.013496875762939453,
+                    "union": 0.024790775030851364,
+                    "vertical": 0.011833700351417065
+                }
+            }
+        }
+    },
+    "Density": {
+        "cell": {
+            "allcell_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allcell_density.csv",
+            "macro_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_macro_density.csv",
+            "stdcell_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_stdcell_density.csv"
+        },
+        "margin": {
+            "horizontal": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_horizontal_margin.csv",
+            "union": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_union_margin.csv",
+            "vertical": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_vertical_margin.csv"
+        },
+        "net": {
+            "allnet_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allnet_density.csv",
+            "global_net_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_global_net_density.csv",
+            "local_net_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_local_net_density.csv"
+        },
+        "pin": {
+            "allcell_pin_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allcell_pin_density.csv",
+            "macro_pin_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_macro_pin_density.csv",
+            "stdcell_pin_density": "/home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_stdcell_pin_density.csv"
+        }
+    },
+    "Wirelength": {
+        "FLUTE": 189389651,
+        "GRWL": 189022000,
+        "HPWL": 137172882,
+        "HTree": 353994883,
+        "VTree": 329323108
+    }
+}

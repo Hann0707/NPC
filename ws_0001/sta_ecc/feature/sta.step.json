@@ -1,0 +1,228 @@
+{
+    "sta": {
+        "corner_count": 13,
+        "expected_corner_count": 13,
+        "missing_corner_count": 0,
+        "setup_violation_count": 0,
+        "hold_violation_count": 0,
+        "loaded_corners": [
+            "MAX_125/Cworst",
+            "MAX_125/RCworst",
+            "MIN_m40/Cbest",
+            "MIN_m40/Cworst",
+            "MIN_m40/RCbest",
+            "MIN_m40/RCworst",
+            "ML_125/Cbest",
+            "ML_125/Cworst",
+            "ML_125/RCbest",
+            "ML_125/RCworst",
+            "TYP_25/TYPICAL",
+            "WCL_m40/Cworst",
+            "WCL_m40/RCworst"
+        ],
+        "missing_corners": [],
+        "signoff_metrics": {
+            "schema_version": 1,
+            "coverage": {
+                "status": "pass",
+                "expected_count": 13,
+                "available_count": 13,
+                "missing_count": 0,
+                "unparseable_count": 0,
+                "missing_corners": [],
+                "unparseable_corners": []
+            },
+            "corners": [
+                {
+                    "sta_corner": "MAX_125/Cworst",
+                    "configured_role": "MAX",
+                    "process_corner": "SS",
+                    "voltage_v": 1.08,
+                    "temperature_c": 125,
+                    "rc_corner": "Cworst",
+                    "label": "MAX - SS - 1.08 V - 125 C - Cworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/MAX_125/Cworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "MAX_125/RCworst",
+                    "configured_role": "MAX",
+                    "process_corner": "SS",
+                    "voltage_v": 1.08,
+                    "temperature_c": 125,
+                    "rc_corner": "RCworst",
+                    "label": "MAX - SS - 1.08 V - 125 C - RCworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/MAX_125/RCworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "WCL_m40/Cworst",
+                    "configured_role": "WCL",
+                    "process_corner": "SS",
+                    "voltage_v": 1.08,
+                    "temperature_c": -40,
+                    "rc_corner": "Cworst",
+                    "label": "WCL - SS - 1.08 V - -40 C - Cworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/WCL_m40/Cworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "WCL_m40/RCworst",
+                    "configured_role": "WCL",
+                    "process_corner": "SS",
+                    "voltage_v": 1.08,
+                    "temperature_c": -40,
+                    "rc_corner": "RCworst",
+                    "label": "WCL - SS - 1.08 V - -40 C - RCworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/WCL_m40/RCworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "TYP_25/TYPICAL",
+                    "configured_role": "TYP",
+                    "process_corner": "TT",
+                    "voltage_v": 1.2,
+                    "temperature_c": 25,
+                    "rc_corner": "TYPICAL",
+                    "label": "TYP - TT - 1.2 V - 25 C - TYPICAL",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/TYP_25/TYPICAL/qor_summary.json"
+                },
+                {
+                    "sta_corner": "MIN_m40/Cworst",
+                    "configured_role": "MIN",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": -40,
+                    "rc_corner": "Cworst",
+                    "label": "MIN - FF - 1.32 V - -40 C - Cworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/MIN_m40/Cworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "MIN_m40/RCworst",
+                    "configured_role": "MIN",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": -40,
+                    "rc_corner": "RCworst",
+                    "label": "MIN - FF - 1.32 V - -40 C - RCworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/MIN_m40/RCworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "MIN_m40/Cbest",
+                    "configured_role": "MIN",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": -40,
+                    "rc_corner": "Cbest",
+                    "label": "MIN - FF - 1.32 V - -40 C - Cbest",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/MIN_m40/Cbest/qor_summary.json"
+                },
+                {
+                    "sta_corner": "MIN_m40/RCbest",
+                    "configured_role": "MIN",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": -40,
+                    "rc_corner": "RCbest",
+                    "label": "MIN - FF - 1.32 V - -40 C - RCbest",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/MIN_m40/RCbest/qor_summary.json"
+                },
+                {
+                    "sta_corner": "ML_125/Cworst",
+                    "configured_role": "ML",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": 125,
+                    "rc_corner": "Cworst",
+                    "label": "ML - FF - 1.32 V - 125 C - Cworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/ML_125/Cworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "ML_125/RCworst",
+                    "configured_role": "ML",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": 125,
+                    "rc_corner": "RCworst",
+                    "label": "ML - FF - 1.32 V - 125 C - RCworst",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/ML_125/RCworst/qor_summary.json"
+                },
+                {
+                    "sta_corner": "ML_125/Cbest",
+                    "configured_role": "ML",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": 125,
+                    "rc_corner": "Cbest",
+                    "label": "ML - FF - 1.32 V - 125 C - Cbest",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/ML_125/Cbest/qor_summary.json"
+                },
+                {
+                    "sta_corner": "ML_125/RCbest",
+                    "configured_role": "ML",
+                    "process_corner": "FF",
+                    "voltage_v": 1.32,
+                    "temperature_c": 125,
+                    "rc_corner": "RCbest",
+                    "label": "ML - FF - 1.32 V - 125 C - RCbest",
+                    "availability": "available",
+                    "reason": null,
+                    "summary_file": "feature/ML_125/RCbest/qor_summary.json"
+                }
+            ],
+            "setup": {
+                "status": "pass",
+                "worst_wns_ns": 8.783,
+                "worst_wns_corner": "MAX_125/Cworst",
+                "worst_tns_ns": 0.0,
+                "worst_tns_corner": "MAX_125/Cworst",
+                "violation_count": 0
+            },
+            "hold": {
+                "status": "pass",
+                "worst_wns_ns": 0.089,
+                "worst_wns_corner": "MIN_m40/RCworst",
+                "worst_tns_ns": 0.0,
+                "worst_tns_corner": "MAX_125/Cworst",
+                "violation_count": 0
+            },
+            "frequency": {
+                "status": "pass",
+                "minimum_mhz": 89.0,
+                "corner": "MAX_125/Cworst"
+            }
+        }
+    },
+    "run": {
+        "state": "Success",
+        "runtime_seconds": 300.08,
+        "peak_memory_mb": 326.172
+    },
+    "constraints": {
+        "sdc": {
+            "availability": "available",
+            "sha256": "550154a17cc8b663c69d2d1840cf15973786b9b996fc353bc0832a81a90583c5",
+            "size_bytes": 254
+        }
+    }
+}

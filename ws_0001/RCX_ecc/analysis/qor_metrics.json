@@ -1,0 +1,627 @@
+{
+    "schema_version": 3,
+    "analysis_revision": "quality-gates-v4",
+    "tool": "ecc",
+    "step": "RCX",
+    "design": "NPC_standalone",
+    "status": "success",
+    "metrics": [
+        {
+            "id": "core_area",
+            "display_name": "Core Area",
+            "value": 53314.8,
+            "unit": "um^2",
+            "category": "area_cost",
+            "direction": "lower_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Layout/core_area"
+            }
+        },
+        {
+            "id": "core_utilization",
+            "display_name": "Core Utilization",
+            "value": 0.31,
+            "unit": "ratio",
+            "category": "area_cost",
+            "direction": "target_range",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Layout/core_usage"
+            }
+        },
+        {
+            "id": "die_area",
+            "display_name": "Die Area",
+            "value": 55178,
+            "unit": "um^2",
+            "category": "area_cost",
+            "direction": "lower_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Layout/die_area"
+            }
+        },
+        {
+            "id": "die_height",
+            "display_name": "Die Height",
+            "value": 235,
+            "unit": "um",
+            "category": "area_cost",
+            "direction": "trend_only",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Layout/die_bounding_height"
+            }
+        },
+        {
+            "id": "die_utilization",
+            "display_name": "Die Utilization",
+            "value": 0.3,
+            "unit": "ratio",
+            "category": "area_cost",
+            "direction": "target_range",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Layout/die_usage"
+            }
+        },
+        {
+            "id": "die_width",
+            "display_name": "Die Width",
+            "value": 234.8,
+            "unit": "um",
+            "category": "area_cost",
+            "direction": "trend_only",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Layout/die_bounding_width"
+            }
+        },
+        {
+            "id": "instance_count",
+            "display_name": "Instance Count",
+            "value": 16607,
+            "unit": "count",
+            "category": "area_cost",
+            "direction": "trend_only",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Statis/num_instances"
+            }
+        },
+        {
+            "id": "io_pin_count",
+            "display_name": "IO Pin Count",
+            "value": 279,
+            "unit": "count",
+            "category": "routability_physical",
+            "direction": "trend_only",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Statis/num_iopins"
+            }
+        },
+        {
+            "id": "net_count",
+            "display_name": "Net Count",
+            "value": 4447,
+            "unit": "count",
+            "category": "routability_physical",
+            "direction": "trend_only",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_metrics",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.db.json",
+                "selector": "/Design Statis/num_nets"
+            }
+        },
+        {
+            "id": "peak_memory_mb",
+            "display_name": "Peak Memory",
+            "value": 407.434,
+            "unit": "MB",
+            "category": "runtime",
+            "direction": "lower_is_better",
+            "scope": "rcx_execution",
+            "corner": null,
+            "project_role": "trend",
+            "step_role": "secondary",
+            "analysis_group": "runtime",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/run/peak_memory_mb"
+            }
+        },
+        {
+            "id": "rcx_expected_corner_count",
+            "display_name": "RCX Expected Corner Count",
+            "value": 9,
+            "unit": "count",
+            "category": "clock_robustness_dfm",
+            "direction": "trend_only",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_corner_coverage",
+            "rating": {
+                "gate": true,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/expected_corner_count"
+            }
+        },
+        {
+            "id": "rcx_missing_corner_count",
+            "display_name": "RCX Missing Corner Count",
+            "value": 0,
+            "unit": "count",
+            "category": "clock_robustness_dfm",
+            "direction": "lower_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "gate",
+            "step_role": "primary",
+            "analysis_group": "rcx_corner_coverage",
+            "rating": {
+                "gate": true,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/signoff_metrics/coverage/missing_count"
+            }
+        },
+        {
+            "id": "rcx_output_def_exists",
+            "display_name": "RCX DEF Exists",
+            "value": 1,
+            "unit": "boolean",
+            "category": "clock_robustness_dfm",
+            "direction": "higher_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_output_artifacts",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/output_def_exists"
+            }
+        },
+        {
+            "id": "rcx_output_gds_exists",
+            "display_name": "RCX GDS Exists",
+            "value": 1,
+            "unit": "boolean",
+            "category": "clock_robustness_dfm",
+            "direction": "higher_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_output_artifacts",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/output_gds_exists"
+            }
+        },
+        {
+            "id": "rcx_spef_file_count",
+            "display_name": "RCX SPEF File Count",
+            "value": 9,
+            "unit": "count",
+            "category": "clock_robustness_dfm",
+            "direction": "trend_only",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_corner_coverage",
+            "rating": {
+                "gate": true,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/spef_file_count"
+            }
+        },
+        {
+            "id": "rcx_spef_parse_failure_count",
+            "display_name": "RCX SPEF Parse Failure Count",
+            "value": 0,
+            "unit": "count",
+            "category": "clock_robustness_dfm",
+            "direction": "lower_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_parse_health",
+            "rating": {
+                "gate": true,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/signoff_metrics/coverage/unparseable_count"
+            }
+        },
+        {
+            "id": "rcx_worst_coupling_capacitance_ff",
+            "display_name": "RCX Worst Coupling Capacitance",
+            "value": 14101.532586,
+            "unit": "fF",
+            "category": "clock_robustness_dfm",
+            "direction": "lower_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_parasitic_envelope",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/signoff_metrics/parasitic_envelope/worst_coupling_capacitance_ff"
+            }
+        },
+        {
+            "id": "rcx_worst_total_capacitance_ff",
+            "display_name": "RCX Worst Total Capacitance",
+            "value": 26813.501842,
+            "unit": "fF",
+            "category": "clock_robustness_dfm",
+            "direction": "lower_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_parasitic_envelope",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/signoff_metrics/parasitic_envelope/worst_total_capacitance_ff"
+            }
+        },
+        {
+            "id": "rcx_worst_total_resistance_ohm",
+            "display_name": "RCX Worst Total Resistance",
+            "value": 331688.928349,
+            "unit": "ohm",
+            "category": "clock_robustness_dfm",
+            "direction": "lower_is_better",
+            "scope": "signoff_rcx",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "rcx_parasitic_envelope",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/signoff_metrics/parasitic_envelope/worst_total_resistance_ohm"
+            }
+        },
+        {
+            "id": "runtime_seconds",
+            "display_name": "Step Runtime",
+            "value": 7.882,
+            "unit": "s",
+            "category": "runtime",
+            "direction": "lower_is_better",
+            "scope": "rcx_execution",
+            "corner": null,
+            "project_role": "trend",
+            "step_role": "secondary",
+            "analysis_group": "runtime",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/run/runtime_seconds"
+            }
+        }
+    ],
+    "details": [
+        {
+            "id": "rcx_electrical_corner_metrics",
+            "presentation": "rcx_spef_corner_table",
+            "summary": {
+                "schema_version": 1,
+                "parsed_corner_count": 9,
+                "parse_failure_count": 0,
+                "worst_total_capacitance_ff": 26813.501842,
+                "worst_coupling_capacitance_ff": 14101.532586,
+                "worst_total_resistance_ohm": 331688.928349,
+                "coverage": {
+                    "status": "pass",
+                    "expected_count": 9,
+                    "available_count": 9,
+                    "missing_count": 0,
+                    "unparseable_count": 0,
+                    "missing_corners": [],
+                    "unparseable_corners": []
+                },
+                "rc_corners": [
+                    {
+                        "rc_corner": "Cbest_125C",
+                        "label": "Cbest_125C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 22169.203217,
+                        "coupling_capacitance_ff": 12493.902694,
+                        "total_resistance_ohm": 261074.534618
+                    },
+                    {
+                        "rc_corner": "Cbest_m40C",
+                        "label": "Cbest_m40C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 22169.203217,
+                        "coupling_capacitance_ff": 12493.902694,
+                        "total_resistance_ohm": 168337.773567
+                    },
+                    {
+                        "rc_corner": "Cworst_125C",
+                        "label": "Cworst_125C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 26813.501842,
+                        "coupling_capacitance_ff": 13722.60792,
+                        "total_resistance_ohm": 252153.246953
+                    },
+                    {
+                        "rc_corner": "Cworst_m40C",
+                        "label": "Cworst_m40C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 26813.501842,
+                        "coupling_capacitance_ff": 13722.60792,
+                        "total_resistance_ohm": 165929.887409
+                    },
+                    {
+                        "rc_corner": "RCbest_125C",
+                        "label": "RCbest_125C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 24738.85871,
+                        "coupling_capacitance_ff": 14101.532586,
+                        "total_resistance_ohm": 200658.008849
+                    },
+                    {
+                        "rc_corner": "RCbest_m40C",
+                        "label": "RCbest_m40C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 24738.85871,
+                        "coupling_capacitance_ff": 14101.532586,
+                        "total_resistance_ohm": 137351.277345
+                    },
+                    {
+                        "rc_corner": "RCworst_125C",
+                        "label": "RCworst_125C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 22862.228965,
+                        "coupling_capacitance_ff": 12092.03544,
+                        "total_resistance_ohm": 331688.928349
+                    },
+                    {
+                        "rc_corner": "RCworst_m40C",
+                        "label": "RCworst_m40C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 22862.228965,
+                        "coupling_capacitance_ff": 12092.03544,
+                        "total_resistance_ohm": 203333.077933
+                    },
+                    {
+                        "rc_corner": "TYPICAL_25C",
+                        "label": "TYPICAL_25C",
+                        "availability": "available",
+                        "reason": null,
+                        "total_capacitance_ff": 23844.437455,
+                        "coupling_capacitance_ff": 13018.668092,
+                        "total_resistance_ohm": 202488.608888
+                    }
+                ]
+            },
+            "feature_source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/rcx/signoff_metrics"
+            }
+        }
+    ],
+    "sources": [
+        {
+            "kind": "feature",
+            "path": "feature/RCX.db.json"
+        },
+        {
+            "kind": "feature",
+            "path": "feature/RCX.step.json"
+        }
+    ],
+    "integrity": {
+        "status": "pass",
+        "invalid_metric_source_ids": [],
+        "invalid_detail_ids": []
+    },
+    "context": {
+        "timing_constraints": {
+            "sdc_sha256": "550154a17cc8b663c69d2d1840cf15973786b9b996fc353bc0832a81a90583c5",
+            "sdc_size_bytes": 254,
+            "source": {
+                "kind": "feature",
+                "path": "feature/RCX.step.json",
+                "selector": "/constraints/sdc"
+            }
+        }
+    }
+}

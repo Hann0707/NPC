@@ -1,4 +1,5 @@
 module IFU #(
+    parameter [31:0] RESET_PC = 32'h30000000,
     parameter RANDOM_DELAY = 0
 )(
     input  clk,
@@ -55,6 +56,7 @@ always @(posedge clk) begin
     end
 end
 
+
 //第二段：状态转移逻辑
 always @(*) begin
     case(state)
@@ -96,7 +98,7 @@ end
 
 always @(posedge clk) begin
     if (rst)
-        pc_reg <= 32'h30000000;
+        pc_reg <= RESET_PC;
     else if (inst_valid)
         pc_reg <= npc;
 end

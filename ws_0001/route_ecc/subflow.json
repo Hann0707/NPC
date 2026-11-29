@@ -1,0 +1,35 @@
+{
+    "path": "/home/utg/ysyx-workbench/NPC/ws_0001/route_ecc/subflow.json",
+    "steps": [
+        {
+            "name": "load data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {}
+        },
+        {
+            "name": "run routing",
+            "state": "Success",
+            "runtime": "0:0:7",
+            "peak memory (mb)": 0,
+            "info": {}
+        },
+        {
+            "name": "save data",
+            "state": "Success",
+            "runtime": "0:0:2",
+            "peak memory (mb)": 0,
+            "info": {}
+        },
+        {
+            "name": "analysis",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {
+                "instance": 5472
+            }
+        }
+    ]
+}

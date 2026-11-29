@@ -6,7 +6,7 @@ module LSU #(
 
     input  [31:0] mem_addr,
     input  [31:0] mem_wdata,
-    input  mem_write,
+    
     input  mem_read,
     input  mem_unsigned,
     input  size,                 // 1: word, 0: byte

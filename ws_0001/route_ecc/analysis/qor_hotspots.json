@@ -1,0 +1,24 @@
+{
+    "schema_version": 3,
+    "analysis_revision": "quality-gates-v4",
+    "tool": "ecc",
+    "step": "route",
+    "design": "NPC_standalone",
+    "hotspots": [
+        {
+            "kind": "routing_overflow",
+            "severity": "critical",
+            "metric_id": "route_la_total_overflow",
+            "display_name": "Route LA Overflow",
+            "value": 2,
+            "unit": "count",
+            "category": "routability_physical",
+            "source": {
+                "kind": "feature",
+                "path": "feature/route.step.json",
+                "selector": "/route/LA"
+            },
+            "description": "Route layer assignment overflow is present."
+        }
+    ]
+}
