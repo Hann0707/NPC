@@ -1,0 +1,35 @@
+{
+    "path": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/subflow.json",
+    "steps": [
+        {
+            "name": "load data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {}
+        },
+        {
+            "name": "run CTS",
+            "state": "Success",
+            "runtime": "0:0:13",
+            "peak memory (mb)": 0,
+            "info": {}
+        },
+        {
+            "name": "save data",
+            "state": "Success",
+            "runtime": "0:0:1",
+            "peak memory (mb)": 141.664,
+            "info": {}
+        },
+        {
+            "name": "analysis",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {
+                "instance": 5472
+            }
+        }
+    ]
+}

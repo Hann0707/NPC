@@ -1,0 +1,73 @@
+{
+  "entity": [
+  {
+    "def": 279,
+    "difference": 0,
+    "entity": "IO(without pg)",
+    "netlist": 279
+  },
+  {
+    "def": 5472,
+    "difference": 0,
+    "entity": "Instance",
+    "netlist": 5472
+  },
+  {
+    "def": 4447,
+    "difference": 0,
+    "entity": "Net",
+    "netlist": 4447
+  }
+],
+  "connectivity": [
+  {
+    "connected": {
+      "count": 4447,
+      "percentage": 100.0
+    },
+    "connectivity": "Routing",
+    "open": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "short": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "total": 4447
+  },
+  {
+    "connected": {
+      "count": 5472,
+      "percentage": 100.0
+    },
+    "connectivity": "Power VDD",
+    "open": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "short": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "total": 5472
+  },
+  {
+    "connected": {
+      "count": 5472,
+      "percentage": 100.0
+    },
+    "connectivity": "Power VSS",
+    "open": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "short": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "total": 5472
+  }
+],
+  "violations": [  ]
+}

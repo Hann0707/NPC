@@ -14,11 +14,12 @@ module IDU(
     output [1:0] wb_sel,
     output alu_src_imm,
     output is_ebreak,
-    input inst_valid,
-    input [1:0] next_state,
-    output is_csrrs
+    input inst_valid
+    
+    
     
 );
+wire is_csrrs;
 wire[6:0] opcode = inst[6:0];
 wire[2:0] funct3 = inst[14:12];
 wire  is_addi;

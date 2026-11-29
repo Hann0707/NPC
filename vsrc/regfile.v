@@ -26,5 +26,5 @@ module RegisterFile #(ADDR_WIDTH = 1, DATA_WIDTH = 1) (
   assign rdata2 = (raddr2 ==0) ? {DATA_WIDTH{1'b0}}:rf[raddr2];
   assign dbg_rdata = (dbg_raddr ==0) ? {DATA_WIDTH{1'b0}}:rf[dbg_raddr];
   assign a0_value = rf[10];
+
   endmodule
-  

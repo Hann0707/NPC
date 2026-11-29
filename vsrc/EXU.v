@@ -1,9 +1,9 @@
 module EXU (
     
-    input is_jalr,
+   
     input[31:0] data1,
     input[31:0] data2,
-    input [31:0] memdata,
+    
     
     input [1:0]alu_op,
     input alu_src_imm,

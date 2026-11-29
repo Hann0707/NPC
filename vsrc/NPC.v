@@ -2,6 +2,7 @@
 `define NPC_RANDOM_DELAY 0
 `endif
 module NPC #(
+    parameter RESET_PC = 32'h30000000,
     parameter RANDOM_DELAY = `NPC_RANDOM_DELAY
 )(
     input         clock,
@@ -46,6 +47,7 @@ end
 
 wire [31:0] a0_value;
 `ifndef SYNTHESIS
+`ifndef __ICARUS__
 import "DPI-C" function void is_ebreak_dpi(input int trap_pc, input int trap_a0);
 always @(posedge clk) begin
     
@@ -57,6 +59,7 @@ always @(posedge clk) begin
         is_ebreak_dpi(pc, a0_value);
     end
 end
+`endif
 `endif
 wire [31:0] ifu_rdata = io_ifu_rdata;
 wire [31:0] ifu_raddr;
@@ -95,14 +98,14 @@ wire [1:0] alu_op;
 wire alu_src_imm;
 wire [31:0] alu_result;
 wire [31:0] memdata;
-wire mem_read;
+
 wire mem_unsigned;
 wire size;
 wire [31:0] jalr_pc;
 wire [1:0] wb_sel;
 reg [31:0] csr_rdata;
 wire [11:0] csr_addr = inst[31:20];
-wire is_csrrs;
+
 always@(*)begin
   case(csr_addr)
     12'hf11:csr_rdata = 32'h79737978;
@@ -128,12 +131,14 @@ IDU u_idu(
     .size(size),
     .wb_sel(wb_sel),
     .is_ebreak(is_ebreak),
-    .inst_valid(inst_valid),
-    .next_state(next_state),
-    .is_csrrs(is_csrrs)
+    .inst_valid(inst_valid)
+    
+    
 );
 
-IFU #(.RANDOM_DELAY(RANDOM_DELAY)) u_ifu(
+IFU #(.RANDOM_DELAY(RANDOM_DELAY),
+    .RESET_PC(RESET_PC)) 
+    u_ifu(
     .clk(clk),
     .rst(rst),
     .npc(npc),
@@ -155,10 +160,10 @@ IFU #(.RANDOM_DELAY(RANDOM_DELAY)) u_ifu(
 );
 
 EXU u_exu(
-    .is_jalr(is_jalr),
+    
     .data1(rdata1),
     .data2(rdata2),
-    .memdata(memdata),
+    
     .alu_op(alu_op),
     .alu_src_imm(alu_src_imm),
     .imm(imm),
@@ -197,7 +202,7 @@ LSU #(.RANDOM_DELAY(RANDOM_DELAY)) u_lsu(
     .rst(rst),
     .mem_addr(alu_result),
     .mem_wdata(rdata2),
-    .mem_write(lsu_write),
+    
     .mem_read(lsu_read),
     .mem_unsigned(mem_unsigned),
     .size(size),
