@@ -86,7 +86,7 @@ extern "C" void pmem_write(int addr, int data, char wmask) {
     }
 }
 
-extern "C" void npc_ebreak(int pc) {
+extern "C" void is_ebreak_dpi(int pc, int /* a0 */) {
     is_ebreak = true;
     ebreak_pc = static_cast<uint32_t>(pc);
 }

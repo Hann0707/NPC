@@ -110,9 +110,10 @@ int main(int argc, char **argv) {
         printf("fail\n");
         return 1;
     }
+    if (Verilated::commandArgsPlusMatch("batch")[0]) return 0;
     while (true) {
-    nvboard_update();
-}
+        nvboard_update();
+    }
     
     
    

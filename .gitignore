@@ -1,20 +1,30 @@
-# ===== Verilator / C++ 构建产物 =====
+# Verilator 构建目录（SoC、单独 NPC、门级和波形仿真）
 /obj_dir/
+/obj_gate/
+/obj_wave/
+/build/
+/dist/
+/csrc/output/
+/Vtop*.cpp
+/Vtop*.h
+/Vtop*.mk
+/VSimTop*.cpp
+/VSimTop*.h
+/VSimTop*.mk
+
+# 编译产物与本地运行镜像
 *.o
 *.a
 *.d
 *.so
 *.so.*
-
-# 如果 Verilator 在仓库根目录生成模型文件
-/V*.cpp
-/V*.h
-/V*.mk
-/V*.d
-
-# ===== 可执行文件与仿真输出 =====
-/sim
 *.exe
+*.vpi
+*.vvp
+/sim
+/flash.bin
+
+# 仿真波形、日志和崩溃转储
 *.vcd
 *.fst
 *.vpd
@@ -22,13 +32,15 @@
 *.gtkw
 *.wave
 *.log
-
-# ===== 崩溃转储 =====
 core
 core.*
 *.core
 
-# ===== 编辑器 / 操作系统 =====
+# ECC / 后端工作区与签核导出
+/ws_[0-9]*/
+/signoff/
+
+# 编辑器、系统和 Python 缓存
 .vscode/
 .idea/
 *.swp
@@ -37,17 +49,5 @@ core.*
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# ===== Python =====
 __pycache__/
 *.pyc
-
-# ===== 其他构建目录 =====
-/build/
-/dist/
-/ws_0001
-# 以后生成的测试产物，按需取消注释
-# *.elf
-# *.bin
-# *.hex
-# *.dump

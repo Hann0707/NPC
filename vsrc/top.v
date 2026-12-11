@@ -21,21 +21,16 @@ wire lsu_reqValid;
     reg ifu_respValid;
 import "DPI-C" function int pmem_read(input int raddr);
 import "DPI-C" function void pmem_write(input int waddr, input int wdata, input byte wmask);
-import "DPI-C" function void npc_ebreak(input int pc);
 wire [31:0] ifu_raddr;
 reg [31:0] ifu_rdata;
 wire [31:0] lsu_addr;
 wire [31:0] lsu_wdata;
 wire [7:0]  lsu_wmask;
-wire        lsu_read = lsu_reqValid && !lsu_write;
 wire        lsu_write;
 assign lsu_wmask[7:4] = 4'b0;
 reg [31:0] lsu_rdata;
-wire [31:0] mem_rdata_o;
-wire [31:0] mem_addr;
-wire [31:0] mem_wdata;
 
-NPC #(.RANDOM_DELAY(RANDOM_DELAY)) u_npc(
+NPC #(.RESET_PC(32'h80000000), .RANDOM_DELAY(RANDOM_DELAY)) u_npc(
     .clock(clk),
     .reset(rst),
     .pc(pc),
@@ -61,43 +56,24 @@ NPC #(.RANDOM_DELAY(RANDOM_DELAY)) u_npc(
 
 );
 
-
-always@(posedge clk)begin
-    if(rst)begin
-        lsu_rdata <= 32'b0;
-        ifu_rdata <= 32'b0;
-        ifu_respValid <= 1'b0;
-        lsu_respValid <= 1'b0;
-    end
-    else begin
-     if(ifu_reqValid)begin
-        ifu_rdata <= pmem_read(ifu_raddr);
-        
-    end
-    
-    
-    else if(lsu_reqValid)begin
-        if(lsu_read)begin
-            lsu_rdata <= pmem_read(lsu_addr);
-            
-        end
-        else if(lsu_write )begin
-            pmem_write(lsu_addr, lsu_wdata, lsu_wmask);
-            
+always @(posedge clk) begin
+    if (rst) begin
+        ifu_rdata <= 0;
+        lsu_rdata <= 0;
+        ifu_respValid <= 0;
+        lsu_respValid <= 0;
+    end else begin
+        ifu_respValid <= ifu_reqValid;
+        lsu_respValid <= lsu_reqValid;
+        if (ifu_reqValid)
+            ifu_rdata <= pmem_read(ifu_raddr);
+        if (lsu_reqValid) begin
+            if (lsu_write)
+                pmem_write(lsu_addr, lsu_wdata, lsu_wmask);
+            else
+                lsu_rdata <= pmem_read(lsu_addr);
         end
     end
-    else if (!rst && is_ebreak) begin
-        npc_ebreak(pc);
-    end
-    ifu_respValid <= ifu_reqValid;
-lsu_respValid <= lsu_reqValid;
-    end
-
-    
 end
-
-
-
-
 
 endmodule

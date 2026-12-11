@@ -1,12 +1,25 @@
 .DEFAULT_GOAL := sim
 
+MODE ?= soc
+RANDOM_DELAY ?= 0
 VSRC := $(filter-out vsrc/top.v vsrc/ysyx_100025070.v,$(wildcard vsrc/*.v))
+
+ifeq ($(MODE),npc)
+SIM_DIR := obj_dir/npc
+CSRC := csrc/npc_main.cpp csrc/minirvEMU.cpp
+
+sim:
+	mkdir -p $(SIM_DIR)
+	verilator --cc --exe --build -j 0 -Wall -Wno-fatal \
+	  --Mdir $(SIM_DIR) --top-module top -GRANDOM_DELAY=$(RANDOM_DELAY) \
+	  vsrc/top.v $(VSRC) $(abspath $(CSRC)) -o sim
+
+else ifeq ($(MODE),soc)
+SIM_DIR := obj_dir
 VSRC += $(shell find ../ysyxSoC/perip -type f \( -name '*.v' -o -name '*.sv' \))
 CSRC := csrc/main.cpp
 INC_DIRS := -I../ysyxSoC/perip/uart16550/rtl \
             -I../ysyxSoC/perip/spi/rtl
-RANDOM_DELAY ?= 0
-
 # NVBoard 的约束文件和自动生成的引脚绑定代码
 NXDC_FILE := constr/SimTop.nxdc
 AUTO_BIND := $(abspath build/auto_bind.cpp)
@@ -24,8 +37,12 @@ sim: $(AUTO_BIND) $(NVBOARD_ARCHIVE)
 	  $(INC_DIRS) ../ysyxSoC/ready-to-run/minirv/ElaborateTop.v $(VSRC) $(CSRC) $(AUTO_BIND) $(NVBOARD_ARCHIVE) \
 	  -CFLAGS "-I$(NVBOARD_USR_INC)" -LDFLAGS "$(LDFLAGS)" -o sim
 
+else
+$(error MODE 请选择 npc 或 soc)
+endif
+
 run: sim
-	./obj_dir/sim $(ARGS)
+	./$(SIM_DIR)/sim $(ARGS)
 
 clean:
 	rm -rf obj_dir build
