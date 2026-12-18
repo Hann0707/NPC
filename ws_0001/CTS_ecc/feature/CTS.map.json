@@ -1,0 +1,93 @@
+{
+    "Congestion": {
+        "map": {
+            "egr": {
+                "horizontal": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/egr_congestion_map/cts_egr_horizontal_overflow.csv",
+                "union": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/egr_congestion_map/cts_egr_union_overflow.csv",
+                "vertical": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/egr_congestion_map/cts_egr_vertical_overflow.csv"
+            },
+            "lutrudy": {
+                "horizontal": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/RUDY_map/cts_lut_rudy_horizontal.csv",
+                "union": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/RUDY_map/cts_lut_rudy_union.csv",
+                "vertical": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/RUDY_map/cts_lut_rudy_vertical.csv"
+            },
+            "rudy": {
+                "horizontal": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/RUDY_map/cts_rudy_horizontal.csv",
+                "union": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/RUDY_map/cts_rudy_union.csv",
+                "vertical": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/RUDY_map/cts_rudy_vertical.csv"
+            }
+        },
+        "overflow": {
+            "max": {
+                "horizontal": 9,
+                "union": 16,
+                "vertical": 16
+            },
+            "top_average": {
+                "horizontal": 29.25,
+                "union": 311.7750244140625,
+                "vertical": 297.7500305175781
+            },
+            "total": {
+                "horizontal": 117,
+                "union": 1750,
+                "vertical": 1633
+            }
+        },
+        "utilization": {
+            "lutrudy": {
+                "max": {
+                    "horizontal": 0.004984000232070684,
+                    "union": 0.008681000210344791,
+                    "vertical": 0.003978999797254801
+                },
+                "top_average": {
+                    "horizontal": 0.017101749777793884,
+                    "union": 0.03125409781932831,
+                    "vertical": 0.01463205087929964
+                }
+            },
+            "rudy": {
+                "max": {
+                    "horizontal": 0.003949999809265137,
+                    "union": 0.00687299994751811,
+                    "vertical": 0.003215000033378601
+                },
+                "top_average": {
+                    "horizontal": 0.013524951413273811,
+                    "union": 0.024821151047945023,
+                    "vertical": 0.011838175356388092
+                }
+            }
+        }
+    },
+    "Density": {
+        "cell": {
+            "allcell_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_allcell_density.csv",
+            "macro_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_macro_density.csv",
+            "stdcell_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_stdcell_density.csv"
+        },
+        "margin": {
+            "horizontal": "",
+            "union": "",
+            "vertical": ""
+        },
+        "net": {
+            "allnet_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_allnet_density.csv",
+            "global_net_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_global_net_density.csv",
+            "local_net_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_local_net_density.csv"
+        },
+        "pin": {
+            "allcell_pin_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_allcell_pin_density.csv",
+            "macro_pin_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_macro_pin_density.csv",
+            "stdcell_pin_density": "/home/utg/ysyx-workbench/NPC/ws_0001/CTS_ecc/feature/density_map/cts_stdcell_pin_density.csv"
+        }
+    },
+    "Wirelength": {
+        "FLUTE": 189751621,
+        "GRWL": 189377000,
+        "HPWL": 137710467,
+        "HTree": 351703209,
+        "VTree": 328974741
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "schema_version": 4,
+    "analysis_revision": "quality-gates-v4",
+    "tool": "ecc",
+    "step": "Harden",
+    "design": "NPC_standalone",
+    "analysis_status": "valid",
+    "quality_status": "pass",
+    "metric_count": 6,
+    "dimensions": {
+        "clock_robustness_dfm": {
+            "metric_count": 4
+        },
+        "runtime": {
+            "metric_count": 2
+        }
+    },
+    "gates": [],
+    "missing_metrics": [],
+    "metrics_file": "qor_metrics.json"
+}

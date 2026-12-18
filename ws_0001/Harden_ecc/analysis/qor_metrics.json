@@ -1,0 +1,177 @@
+{
+    "schema_version": 3,
+    "analysis_revision": "quality-gates-v4",
+    "tool": "ecc",
+    "step": "Harden",
+    "design": "NPC_standalone",
+    "status": "success",
+    "metrics": [
+        {
+            "id": "harden_artifact_missing_count",
+            "display_name": "Harden Missing Artifact Count",
+            "value": 0,
+            "unit": "count",
+            "category": "clock_robustness_dfm",
+            "direction": "lower_is_better",
+            "scope": "final_delivery",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "harden_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/Harden.step.json",
+                "selector": "/harden/artifact_missing_count"
+            }
+        },
+        {
+            "id": "harden_gds_exists",
+            "display_name": "Harden GDS Exists",
+            "value": 1,
+            "unit": "boolean",
+            "category": "clock_robustness_dfm",
+            "direction": "higher_is_better",
+            "scope": "final_delivery",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "harden_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/Harden.step.json",
+                "selector": "/harden/artifacts/harden_gds_exists"
+            }
+        },
+        {
+            "id": "harden_lef_exists",
+            "display_name": "Harden LEF Exists",
+            "value": 1,
+            "unit": "boolean",
+            "category": "clock_robustness_dfm",
+            "direction": "higher_is_better",
+            "scope": "final_delivery",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "harden_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/Harden.step.json",
+                "selector": "/harden/artifacts/harden_lef_exists"
+            }
+        },
+        {
+            "id": "harden_lib_exists",
+            "display_name": "Harden LIB Exists",
+            "value": 1,
+            "unit": "boolean",
+            "category": "clock_robustness_dfm",
+            "direction": "higher_is_better",
+            "scope": "final_delivery",
+            "corner": null,
+            "project_role": "final",
+            "step_role": "primary",
+            "analysis_group": "harden_metrics",
+            "rating": {
+                "gate": false,
+                "score": true,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/Harden.step.json",
+                "selector": "/harden/artifacts/harden_lib_exists"
+            }
+        },
+        {
+            "id": "peak_memory_mb",
+            "display_name": "Peak Memory",
+            "value": 683.648,
+            "unit": "MB",
+            "category": "runtime",
+            "direction": "lower_is_better",
+            "scope": "harden_execution",
+            "corner": null,
+            "project_role": "trend",
+            "step_role": "secondary",
+            "analysis_group": "runtime",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/Harden.step.json",
+                "selector": "/run/peak_memory_mb"
+            }
+        },
+        {
+            "id": "runtime_seconds",
+            "display_name": "Step Runtime",
+            "value": 13.396,
+            "unit": "s",
+            "category": "runtime",
+            "direction": "lower_is_better",
+            "scope": "harden_execution",
+            "corner": null,
+            "project_role": "trend",
+            "step_role": "secondary",
+            "analysis_group": "runtime",
+            "rating": {
+                "gate": false,
+                "score": false,
+                "trend": true
+            },
+            "confidence": "high",
+            "source": {
+                "kind": "feature",
+                "path": "feature/Harden.step.json",
+                "selector": "/run/runtime_seconds"
+            }
+        }
+    ],
+    "details": [],
+    "sources": [
+        {
+            "kind": "feature",
+            "path": "feature/Harden.step.json"
+        }
+    ],
+    "integrity": {
+        "status": "pass",
+        "invalid_metric_source_ids": [],
+        "invalid_detail_ids": []
+    },
+    "context": {
+        "timing_constraints": {
+            "sdc_sha256": "550154a17cc8b663c69d2d1840cf15973786b9b996fc353bc0832a81a90583c5",
+            "sdc_size_bytes": 254,
+            "source": {
+                "kind": "feature",
+                "path": "feature/Harden.step.json",
+                "selector": "/constraints/sdc"
+            }
+        }
+    }
+}

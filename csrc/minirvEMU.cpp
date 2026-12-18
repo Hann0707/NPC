@@ -7,9 +7,6 @@
 uint32_t PC = 0x80000000;
  uint32_t R[32] = {0};
  uint8_t M[128 << 20];
- extern "C" uint32_t uart_status;
- extern "C" long long hi;
- extern "C" long long lo;
 bool emu_load_bin(const char *path) {
     FILE *fp = fopen(path, "rb");
     if (!fp) { perror("fopen"); return false; }
@@ -35,8 +32,12 @@ static bool is_mmio(uint32_t addr) {
     return addr <0x80000000 || addr >=0x80000000 + (128 << 20);   
 }
 
- void inst_cycle (int *end) //end是一个指针，指向一个int类型的变量，用于标记是否遇到ebreak指令
+ void inst_cycle (int *end, uint64_t cycle) //end是一个指针，指向一个int类型的变量，用于标记是否遇到ebreak指令
  {
+    if (is_mmio(PC) || (PC & 3u)) {
+        fprintf(stderr, "DiffTest: invalid reference PC 0x%08x\n", PC);
+        exit(1);
+    }
     uint32_t inst = ((uint32_t)MEM(PC+3) << 24) |((uint32_t)MEM(PC+2) << 16) | ((uint32_t)MEM(PC+1) << 8) | (uint32_t)MEM(PC);
     
     int32_t imm = (int32_t)inst >> 20;
@@ -91,19 +92,14 @@ static bool is_mmio(uint32_t addr) {
         PC_jump_flag = 0;
         if(rd != 0){
             uint32_t b = R[rs1] + imm;
-            if (b == 0x10000004u){
-                R[rd] = (uint32_t)uart_status;//与dut保持一致
-            }
-            else if(b == 0x20000000u){
-                R[rd] = lo & 0xffffffffu;
-            }
-            else if(b == 0x20000004u){
-                R[rd] = hi & 0xffffffffu;
+            if (b == 0x10000005u){
+                R[rd] = 0x2000; // UART LSR: THR empty
             }
             else if(is_mmio(b)){
                 R[rd] = 0;
             }
             else {
+                b &= ~3u;
                 R[rd] = (uint32_t)MEM(b) | ((uint32_t)MEM(b+1) << 8)
                       | ((uint32_t)MEM(b+2) << 16) | ((uint32_t)MEM(b+3) << 24);
             }
@@ -113,6 +109,7 @@ static bool is_mmio(uint32_t addr) {
         PC_jump_flag = 0;
         uint32_t a = R[rs1] + S_imm;
         if(!is_mmio(a)){
+            a &= ~3u;
             MEM(a)   = R[rs2] & 0xff;
             MEM(a+1) = (R[rs2] >> 8) & 0xff;
             MEM(a+2) = (R[rs2] >> 16) & 0xff;
@@ -123,14 +120,8 @@ static bool is_mmio(uint32_t addr) {
         PC_jump_flag = 0;
         if(rd != 0){
             uint32_t b = R[rs1] + imm;
-            if(b == 0x10000004u){
-                R[rd] = (uint32_t)uart_status & 0xff;
-            }
-            else if(b == 0x20000000u){
-                R[rd] = lo & 0xff;
-            }
-            else if(b == 0x20000004u){
-                R[rd] = hi & 0xff;
+            if (b == 0x10000005u){
+                R[rd] = 0x20; // UART LSR: THR empty
             }
             else if(is_mmio(b)){ R[rd] = 0;}
             else R[rd] = MEM(b) & 0x000000ff;
@@ -141,8 +132,21 @@ static bool is_mmio(uint32_t addr) {
         uint32_t a = R[rs1] + S_imm;
         if(!is_mmio(a)) MEM(a) = R[rs2] & 0xff;
     }
+    else if(opcode == 0x73 && funct3 == 2 && rs1 == 0){
+        uint32_t value = 0;
+        switch (inst >> 20) {
+            case 0xf11: value = 0x79737978; break;
+            case 0xf12: value = 0x05f642ee; break;
+            case 0xb00: value = (uint32_t)cycle; break;
+            case 0xb80: value = (uint32_t)(cycle >> 32); break;
+        }
+        if (rd != 0) R[rd] = value;
+    }
     else if(inst == 0x00100073){
         *end = 1;
+    } else {
+        fprintf(stderr, "DiffTest: unsupported instruction 0x%08x at pc=0x%08x\n", inst, PC);
+        exit(1);
     }
 
     if(PC_jump_flag == 0){

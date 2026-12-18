@@ -1,0 +1,827 @@
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - 
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - ############################################################
+2026-11-29 03:02:46,634 - NPC_standalone - INFO -                        workspace info                       
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - ############################################################
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - 
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - workspace      : /home/utg/ysyx-workbench/NPC/ws_0001
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - config         : /home/utg/ysyx-workbench/NPC/ws_0001/config
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - PDK            : ics55
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - design         : NPC_standalone
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - top module     : NPC_standalone
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - origin def     : None
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - origin verilog : /home/utg/ysyx-workbench/NPC/ws_0001/origin/NPC_wangbiao_Synthesis.v.gz
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - input filelist : None
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - sdc            : /home/utg/ysyx-workbench/NPC/ws_0001/origin/NPC.sdc
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - spef           : None
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - 
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - ############################################################
+2026-11-29 03:02:46,634 - NPC_standalone - INFO -                       parameters info                      
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - ############################################################
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - 
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - parameters     : /home/utg/ysyx-workbench/NPC/ws_0001/home/parameters.json
+2026-11-29 03:02:46,634 - NPC_standalone - INFO - 
++------------+----------------+
+| Key        | Value          |
++------------+----------------+
+| PDK        | ics55          |
+| Design     | NPC_standalone |
+| Top module | NPC_standalone |
++------------+----------------+
+
+[Die]
++------+----------------+
+| Key  | Value          |
++------+----------------+
+| Size | [234.8, 235.0] |
+| Area | 55178.0        |
++------+----------------+
+
+[Core]
++---------------+-------------------------+
+| Key           | Value                   |
++---------------+-------------------------+
+| Size          | [230.8, 231.0]          |
+| Area          | 53314.8                 |
+| Bounding box  | (2 , 2) (232.8 , 233.0) |
+| Utilitization | 0.3                     |
+| Margin        | [2, 2]                  |
+| Aspect ratio  | 0.9991489361702128      |
++---------------+-------------------------+
+
++----------------------+--------------------------+
+| Key                  | Value                    |
++----------------------+--------------------------+
+| Max fanout           | 32                       |
+| Target density       | 0.2                      |
+| Target overflow      | 0.1                      |
+| Global right padding | 0                        |
+| Cell padding x       | 300                      |
+| Routability opt flag | 1                        |
+| Clock                | clock                    |
+| Frequency max [MHz]  | 50                       |
+| Bottom layer         | MET2                     |
+| Top layer            | MET5                     |
+| PDK Root             | /home/utg/icsprout55-pdk |
+| Design Tool          | backend                  |
+| description          |                          |
++----------------------+--------------------------+
+2026-11-29 03:02:53,560 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.29    |
+| Core util        | 0.3     |
+| Total io pins    | 279     |
+| Total instances  | 5356    |
+| Total nets       | 4331    |
++------------------+---------+
+2026-11-29 03:02:53,602 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 5466    |
+| Total nets       | 4441    |
+| Max fanout       | 32      |
++------------------+---------+
+2026-11-29 03:02:53,717 - NPC_standalone - INFO - 
+metrics - 
++------------------+------------+
+| Key              | Value      |
++------------------+------------+
+| Tool             | dreamplace |
+| Die area [μm^2]  | 55178      |
+| Core area [μm^2] | 53314.8    |
+| Die width [um]   | 234.8      |
+| Die height [um]  | 235        |
+| Die util         | 0.3        |
+| Core util        | 0.31       |
+| Total io pins    | 279        |
+| Total instances  | 5466       |
+| Total nets       | 4441       |
++------------------+------------+
+
+[place_map_metrics]
++------------------------+------------------------------------------------------------------------------+
+| Key                    | Value                                                                        |
++------------------------+------------------------------------------------------------------------------+
+| schema_version         | 1                                                                            |
+| source_file            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/place.map.json |
+| top_average_definition | mean of the highest 5 percent of valid bins                                  |
+| high_bin_definition    | valid bins at or above 90 percent of the map peak                            |
++------------------------+------------------------------------------------------------------------------+
+
+  [maps]
+  +----+------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------+-----------+-----------+--------------+-------------+---------------+----------------------+----------+-----------------------+-----------------------+----------------+------------------------+
+  | #  | group      | metric              | direction  | source_file                                                                                                        | available | row_count | column_count | value_count | nonzero_count | nonzero_ratio        | max      | top_5_percent_average | high_bin_threshold    | high_bin_count | high_bin_ratio         |
+  +----+------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------+-----------+-----------+--------------+-------------+---------------+----------------------+----------+-----------------------+-----------------------+----------------+------------------------+
+  | 1  | congestion | egr                 | horizontal | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_horizontal_overflow.csv | true      | 167       | 167          | 27889       | 48            | 0.001721108680841909 | 9        | 0.09032258064516129   | 8.1                   | 1              | 3.58564308508731e-05   |
+  | 2  | congestion | egr                 | union      | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_union_overflow.csv      | true      | 167       | 167          | 27889       | 658           | 0.023593531499874504 | 16       | 1.2344086021505376    | 14.4                  | 3              | 0.00010756929255261931 |
+  | 3  | congestion | egr                 | vertical   | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_vertical_overflow.csv   | true      | 167       | 167          | 27889       | 618           | 0.02215927426583958  | 16       | 1.1440860215053763    | 14.4                  | 3              | 0.00010756929255261931 |
+  | 4  | congestion | lutrudy             | horizontal | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_horizontal.csv               | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.004975 | 0.0037885862068965507 | 0.004477500000000001  | 2              | 0.0017301038062283738  |
+  | 5  | congestion | lutrudy             | union      | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_union.csv                    | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.008671 | 0.007029999999999997  | 0.0078039             | 6              | 0.005190311418685121   |
+  | 6  | congestion | lutrudy             | vertical   | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_vertical.csv                 | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.003985 | 0.003308431034482759  | 0.0035865             | 8              | 0.006920415224913495   |
+  | 7  | congestion | rudy                | horizontal | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_horizontal.csv                   | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.003944 | 0.002996810344827586  | 0.0035495999999999995 | 2              | 0.0017301038062283738  |
+  | 8  | congestion | rudy                | union      | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_union.csv                        | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.006865 | 0.005581999999999998  | 0.0061785             | 7              | 0.006055363321799308   |
+  | 9  | congestion | rudy                | vertical   | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_vertical.csv                     | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.003218 | 0.0026725689655172414 | 0.0028962             | 7              | 0.006055363321799308   |
+  | 10 | cell       | allcell_density     |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allcell_density.csv                | true      | 34        | 34           | 1156        | 1124          | 0.972318339100346    | 0.604898 | 0.49650946551724146   | 0.5444082             | 5              | 0.004325259515570935   |
+  | 11 | cell       | macro_density       |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_macro_density.csv                  | true      | 34        | 34           | 1156        | 0             | 0.0                  | 0        | 0.0                   | 0.0                   | 0              | 0.0                    |
+  | 12 | cell       | stdcell_density     |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_stdcell_density.csv                | true      | 34        | 34           | 1156        | 1063          | 0.9195501730103807   | 0.604898 | 0.4907530172413795    | 0.5444082             | 5              | 0.004325259515570935   |
+  | 13 | margin     | horizontal          |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_horizontal_margin.csv               | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 230800   | 230800.0              | 207720.0              | 1156           | 1.0                    |
+  | 14 | margin     | union               |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_union_margin.csv                    | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 461800   | 461800.0              | 415620.0              | 1156           | 1.0                    |
+  | 15 | margin     | vertical            |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_vertical_margin.csv                 | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 231000   | 231000.0              | 207900.0              | 1156           | 1.0                    |
+  | 16 | net        | allnet_density      |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allnet_density.csv                 | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 251      | 230.8448275862069     | 225.9                 | 40             | 0.03460207612456748    |
+  | 17 | net        | global_net_density  |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_global_net_density.csv             | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 249      | 229.32758620689654    | 224.1                 | 38             | 0.0328719723183391     |
+  | 18 | net        | local_net_density   |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_local_net_density.csv              | true      | 34        | 34           | 1156        | 452           | 0.39100346020761245  | 6        | 3.603448275862069     | 5.4                   | 1              | 0.0008650519031141869  |
+  | 19 | pin        | allcell_pin_density |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allcell_pin_density.csv            | true      | 34        | 34           | 1156        | 1121          | 0.9697231833910035   | 67       | 53.224137931034484    | 60.300000000000004    | 4              | 0.0034602076124567475  |
+  | 20 | pin        | macro_pin_density   |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_macro_pin_density.csv              | true      | 34        | 34           | 1156        | 0             | 0.0                  | 0        | 0.0                   | 0.0                   | 0              | 0.0                    |
+  | 21 | pin        | stdcell_pin_density |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_stdcell_pin_density.csv            | true      | 34        | 34           | 1156        | 1059          | 0.9160899653979239   | 67       | 51.827586206896555    | 60.300000000000004    | 4              | 0.0034602076124567475  |
+  +----+------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------+-----------+-----------+--------------+-------------+---------------+----------------------+----------+-----------------------+-----------------------+----------------+------------------------+
+
++-------------------------------------+----------------------+
+| Key                                 | Value                |
++-------------------------------------+----------------------+
+| HPWL                                | 137172.882           |
+| GRWL                                | 189022               |
+| FLUTE                               | 189389.651           |
+| place_congestion_egr_overflow_total | 1722                 |
+| place_congestion_egr_overflow_max   | 16                   |
+| place_rudy_utilization_max          | 0.006864999886602163 |
+| place_lutrudy_utilization_max       | 0.00867099966853857  |
++-------------------------------------+----------------------+
+2026-11-29 03:02:53,774 - NPC_standalone - INFO - 
+metrics - 
++-------------------------+---------+
+| Key                     | Value   |
++-------------------------+---------+
+| Tool                    | ecc     |
+| Die area [μm^2]         | 55178   |
+| Core area [μm^2]        | 53314.8 |
+| Die width [um]          | 234.8   |
+| Die height [um]         | 235     |
+| Die util                | 0.3     |
+| Core util               | 0.31    |
+| Total io pins           | 279     |
+| Total instances         | 5472    |
+| Total nets              | 4447    |
+| buffer_num              | 6       |
+| buffer_area             | 16.8    |
+| clock_path_max_buffer   | 2       |
+| clock_path_min_buffer   | 2       |
+| total_clock_wirelength  | 1415282 |
+| max_clock_wirelength    | 294366  |
+| max_level_of_clock_tree | 2       |
++-------------------------+---------+
+2026-11-29 03:02:53,837 - NPC_standalone - INFO - 
+metrics - 
++------------------+------------+
+| Key              | Value      |
++------------------+------------+
+| Tool             | dreamplace |
+| Die area [μm^2]  | 55178      |
+| Core area [μm^2] | 53314.8    |
+| Die width [um]   | 234.8      |
+| Die height [um]  | 235        |
+| Die util         | 0.3        |
+| Core util        | 0.31       |
+| Total io pins    | 279        |
+| Total instances  | 5472       |
+| Total nets       | 4447       |
++------------------+------------+
+2026-11-29 03:02:53,901 - NPC_standalone - INFO - 
+metrics - 
++------------------+------------+
+| Key              | Value      |
++------------------+------------+
+| Tool             | ecc        |
+| Die area [μm^2]  | 55178      |
+| Core area [μm^2] | 53314.8    |
+| Die width [um]   | 234.8      |
+| Die height [um]  | 235        |
+| Die util         | 0.3        |
+| Core util        | 0.31       |
+| Total io pins    | 279        |
+| Total instances  | 5472       |
+| Total nets       | 4447       |
+| wire_len         | 200121.881 |
+| num_via          | 29410      |
++------------------+------------+
+
+[route_layer_metrics]
++--------------------+------------------------------------------------------------------------+
+| Key                | Value                                                                  |
++--------------------+------------------------------------------------------------------------+
+| schema_version     | 1                                                                      |
+| source_file        | /home/utg/ysyx-workbench/NPC/ws_0001/route_ecc/feature/route.step.json |
+| final_dr_iteration | 3                                                                      |
++--------------------+------------------------------------------------------------------------+
+
+  [layers]
+  +---+-------+-------------+----------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+  | # | layer | layer_index | la                                                                                     | dr                                                                                                |
+  +---+-------+-------------+----------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+  | 1 | 0     | 0           | {"demand": 0, "overflow": 0, "wirelength": 0, "via_count": 0}                          | {"wirelength": 0, "via_count": 0, "violation_count": 0, "patch_count": 0}                         |
+  | 2 | 1     | 1           | {"demand": 24839, "overflow": 0, "wirelength": 43541.40000000177, "via_count": 0}      | {"wirelength": 48961.216999999924, "via_count": 0, "violation_count": 0, "patch_count": 69}       |
+  | 3 | 2     | 2           | {"demand": 29091, "overflow": 0, "wirelength": 52607.500000003456, "via_count": 19574} | {"wirelength": 55743.801999998985, "via_count": 21003, "violation_count": 0, "patch_count": 1372} |
+  | 4 | 3     | 3           | {"demand": 37068, "overflow": 1, "wirelength": 51991.600000000515, "via_count": 5437}  | {"wirelength": 52003.148999999656, "via_count": 5454, "violation_count": 0, "patch_count": 968}   |
+  | 5 | 4     | 4           | {"demand": 32532, "overflow": 1, "wirelength": 45565.799999999945, "via_count": 3450}  | {"wirelength": 43413.71299999977, "via_count": 2953, "violation_count": 0, "patch_count": 1}      |
+  | 6 | 5     | 5           | {"demand": 0, "overflow": 0, "wirelength": 0, "via_count": 0}                          | {"wirelength": 0, "via_count": 0, "violation_count": 0, "patch_count": 0}                         |
+  | 7 | 6     | 6           | {"demand": 0, "overflow": 0, "wirelength": 0, "via_count": 0}                          | {"wirelength": 0, "via_count": 0, "violation_count": 0, "patch_count": 0}                         |
+  +---+-------+-------------+----------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+
++--------------------------------+--------------------+
+| Key                            | Value              |
++--------------------------------+--------------------+
+| route_la_total_overflow        | 2                  |
+| route_la_total_demand          | 123530             |
+| route_dr_total_violation_count | 0                  |
+| route_dr_total_patch_count     | 2410               |
+| route_dr_total_wirelength      | 200121.88100000905 |
+| route_dr_total_via_count       | 29410              |
++--------------------------------+--------------------+
+2026-11-29 03:02:53,961 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 5472    |
+| Total nets       | 4447    |
+| drc_num          | 0       |
++------------------+---------+
+2026-11-29 03:02:54,025 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 5472    |
+| Total nets       | 4447    |
+| lvs_count        | 0       |
++------------------+---------+
+2026-11-29 03:02:54,083 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 16607   |
+| Total nets       | 4447    |
++------------------+---------+
+2026-11-29 03:02:54,141 - NPC_standalone - INFO - 
+metrics - 
++-----------------------------------+---------------+
+| Key                               | Value         |
++-----------------------------------+---------------+
+| Tool                              | ecc           |
+| Die area [μm^2]                   | 55178         |
+| Core area [μm^2]                  | 53314.8       |
+| Die width [um]                    | 234.8         |
+| Die height [um]                   | 235           |
+| Die util                          | 0.3           |
+| Core util                         | 0.31          |
+| Total io pins                     | 279           |
+| Total instances                   | 16607         |
+| Total nets                        | 4447          |
+| rcx_spef_file_count               | 9             |
+| rcx_expected_corner_count         | 9             |
+| rcx_missing_corner_count          | 0             |
+| rcx_output_def_exists             | 1             |
+| rcx_output_gds_exists             | 1             |
+| rcx_spef_parse_failure_count      | 0             |
+| rcx_worst_total_capacitance_ff    | 26813.501842  |
+| rcx_worst_coupling_capacitance_ff | 14101.532586  |
+| rcx_worst_total_resistance_ohm    | 331688.928349 |
++-----------------------------------+---------------+
+
+[rcx_electrical_corner_metrics]
++-------------------------------+---------------+
+| Key                           | Value         |
++-------------------------------+---------------+
+| schema_version                | 1             |
+| parsed_corner_count           | 9             |
+| parse_failure_count           | 0             |
+| worst_total_capacitance_ff    | 26813.501842  |
+| worst_coupling_capacitance_ff | 14101.532586  |
+| worst_total_resistance_ohm    | 331688.928349 |
++-------------------------------+---------------+
+
+  [coverage]
+  +---------------------+-------+
+  | Key                 | Value |
+  +---------------------+-------+
+  | status              | pass  |
+  | expected_count      | 9     |
+  | available_count     | 9     |
+  | missing_count       | 0     |
+  | unparseable_count   | 0     |
+  | missing_corners     | []    |
+  | unparseable_corners | []    |
+  +---------------------+-------+
+
+  [rc_corners]
+  +---+--------------+--------------+--------------+--------+----------------------+-------------------------+----------------------+
+  | # | rc_corner    | label        | availability | reason | total_capacitance_ff | coupling_capacitance_ff | total_resistance_ohm |
+  +---+--------------+--------------+--------------+--------+----------------------+-------------------------+----------------------+
+  | 1 | Cbest_125C   | Cbest_125C   | available    |        | 22169.203217         | 12493.902694            | 261074.534618        |
+  | 2 | Cbest_m40C   | Cbest_m40C   | available    |        | 22169.203217         | 12493.902694            | 168337.773567        |
+  | 3 | Cworst_125C  | Cworst_125C  | available    |        | 26813.501842         | 13722.60792             | 252153.246953        |
+  | 4 | Cworst_m40C  | Cworst_m40C  | available    |        | 26813.501842         | 13722.60792             | 165929.887409        |
+  | 5 | RCbest_125C  | RCbest_125C  | available    |        | 24738.85871          | 14101.532586            | 200658.008849        |
+  | 6 | RCbest_m40C  | RCbest_m40C  | available    |        | 24738.85871          | 14101.532586            | 137351.277345        |
+  | 7 | RCworst_125C | RCworst_125C | available    |        | 22862.228965         | 12092.03544             | 331688.928349        |
+  | 8 | RCworst_m40C | RCworst_m40C | available    |        | 22862.228965         | 12092.03544             | 203333.077933        |
+  | 9 | TYPICAL_25C  | TYPICAL_25C  | available    |        | 23844.437455         | 13018.668092            | 202488.608888        |
+  +---+--------------+--------------+--------------+--------+----------------------+-------------------------+----------------------+
+2026-11-29 03:02:54,244 - NPC_standalone - INFO - 
+metrics - 
++----------------------------+------------------------+
+| Key                        | Value                  |
++----------------------------+------------------------+
+| Tool                       | ecc                    |
+| Die area [μm^2]            | 55178                  |
+| Core area [μm^2]           | 53314.8                |
+| Die width [um]             | 234.8                  |
+| Die height [um]            | 235                    |
+| Die util                   | 0.3                    |
+| Core util                  | 0.31                   |
+| Total io pins              | 279                    |
+| Total instances            | 16607                  |
+| Total nets                 | 4447                   |
+| max_WNS                    | 8.783                  |
+| max_TNS                    | 0                      |
+| min_WNS                    | 0.089                  |
+| min_TNS                    | 0                      |
+| Frequency [MHz]            | 89                     |
+| setup_violation_count      | 0                      |
+| hold_violation_count       | 0                      |
+| sta_corner_count           | 13                     |
+| sta_expected_corner_count  | 13                     |
+| sta_missing_corner_count   | 0                      |
+| sta_corner_scope           | all_configured_corners |
+| sta_worst_setup_corner     | MAX_125/Cworst         |
+| sta_worst_setup_tns_corner | MAX_125/Cworst         |
+| sta_worst_hold_corner      | MIN_m40/RCworst        |
+| sta_worst_hold_tns_corner  | MAX_125/Cworst         |
+| sta_worst_frequency_corner | MAX_125/Cworst         |
++----------------------------+------------------------+
+
+[sta_path_group_metrics]
++----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Key            | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
++----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| schema_version | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| source_files   | [/home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/TYP_25/TYPICAL/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cbest/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCbest/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cbest/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCbest/qor_summary.json] |
++----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+  [records]
+  +----+-----------------+------------+---------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------+------------------------------------+
+  | #  | corner          | path_group | source_file                                                                           | corner_context                                                                                                                                                                                       | setup                                                     | hold                               |
+  +----+-----------------+------------+---------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------+------------------------------------+
+  | 1  | MAX_125/Cworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/Cworst/qor_summary.json  | {"sta_corner": "MAX_125/Cworst", "configured_role": "MAX", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": 125, "rc_corner": "Cworst", "label": "MAX - SS - 1.08 V - 125 C - Cworst"}    | {"wns": 8.783, "tns": 0, "nvp": 0, "frequency_mhz": 89}   | {"wns": 0.272, "tns": 0, "nvp": 0} |
+  | 2  | MAX_125/RCworst | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/RCworst/qor_summary.json | {"sta_corner": "MAX_125/RCworst", "configured_role": "MAX", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": 125, "rc_corner": "RCworst", "label": "MAX - SS - 1.08 V - 125 C - RCworst"} | {"wns": 9.94, "tns": 0, "nvp": 0, "frequency_mhz": 99}    | {"wns": 0.268, "tns": 0, "nvp": 0} |
+  | 3  | MIN_m40/Cbest   | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cbest/qor_summary.json   | {"sta_corner": "MIN_m40/Cbest", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "Cbest", "label": "MIN - FF - 1.32 V - -40 C - Cbest"}       | {"wns": 17.286, "tns": 0, "nvp": 0, "frequency_mhz": 368} | {"wns": 0.089, "tns": 0, "nvp": 0} |
+  | 4  | MIN_m40/Cworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cworst/qor_summary.json  | {"sta_corner": "MIN_m40/Cworst", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "Cworst", "label": "MIN - FF - 1.32 V - -40 C - Cworst"}    | {"wns": 16.985, "tns": 0, "nvp": 0, "frequency_mhz": 332} | {"wns": 0.091, "tns": 0, "nvp": 0} |
+  | 5  | MIN_m40/RCbest  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCbest/qor_summary.json  | {"sta_corner": "MIN_m40/RCbest", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "RCbest", "label": "MIN - FF - 1.32 V - -40 C - RCbest"}    | {"wns": 17.128, "tns": 0, "nvp": 0, "frequency_mhz": 348} | {"wns": 0.09, "tns": 0, "nvp": 0}  |
+  | 6  | MIN_m40/RCworst | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCworst/qor_summary.json | {"sta_corner": "MIN_m40/RCworst", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "RCworst", "label": "MIN - FF - 1.32 V - -40 C - RCworst"} | {"wns": 17.239, "tns": 0, "nvp": 0, "frequency_mhz": 362} | {"wns": 0.089, "tns": 0, "nvp": 0} |
+  | 7  | ML_125/Cbest    | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cbest/qor_summary.json    | {"sta_corner": "ML_125/Cbest", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "Cbest", "label": "ML - FF - 1.32 V - 125 C - Cbest"}          | {"wns": 16.719, "tns": 0, "nvp": 0, "frequency_mhz": 305} | {"wns": 0.1, "tns": 0, "nvp": 0}   |
+  | 8  | ML_125/Cworst   | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cworst/qor_summary.json   | {"sta_corner": "ML_125/Cworst", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "Cworst", "label": "ML - FF - 1.32 V - 125 C - Cworst"}       | {"wns": 16.328, "tns": 0, "nvp": 0, "frequency_mhz": 272} | {"wns": 0.102, "tns": 0, "nvp": 0} |
+  | 9  | ML_125/RCbest   | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCbest/qor_summary.json   | {"sta_corner": "ML_125/RCbest", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "RCbest", "label": "ML - FF - 1.32 V - 125 C - RCbest"}       | {"wns": 16.515, "tns": 0, "nvp": 0, "frequency_mhz": 287} | {"wns": 0.101, "tns": 0, "nvp": 0} |
+  | 10 | ML_125/RCworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCworst/qor_summary.json  | {"sta_corner": "ML_125/RCworst", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "RCworst", "label": "ML - FF - 1.32 V - 125 C - RCworst"}    | {"wns": 16.657, "tns": 0, "nvp": 0, "frequency_mhz": 299} | {"wns": 0.101, "tns": 0, "nvp": 0} |
+  | 11 | TYP_25/TYPICAL  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/TYP_25/TYPICAL/qor_summary.json  | {"sta_corner": "TYP_25/TYPICAL", "configured_role": "TYP", "process_corner": "TT", "voltage_v": 1.2, "temperature_c": 25, "rc_corner": "TYPICAL", "label": "TYP - TT - 1.2 V - 25 C - TYPICAL"}      | {"wns": 15.182, "tns": 0, "nvp": 0, "frequency_mhz": 208} | {"wns": 0.144, "tns": 0, "nvp": 0} |
+  | 12 | WCL_m40/Cworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/Cworst/qor_summary.json  | {"sta_corner": "WCL_m40/Cworst", "configured_role": "WCL", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": -40, "rc_corner": "Cworst", "label": "WCL - SS - 1.08 V - -40 C - Cworst"}    | {"wns": 9.026, "tns": 0, "nvp": 0, "frequency_mhz": 91}   | {"wns": 0.265, "tns": 0, "nvp": 0} |
+  | 13 | WCL_m40/RCworst | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/RCworst/qor_summary.json | {"sta_corner": "WCL_m40/RCworst", "configured_role": "WCL", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": -40, "rc_corner": "RCworst", "label": "WCL - SS - 1.08 V - -40 C - RCworst"} | {"wns": 10.064, "tns": 0, "nvp": 0, "frequency_mhz": 101} | {"wns": 0.262, "tns": 0, "nvp": 0} |
+  +----+-----------------+------------+---------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------+------------------------------------+
+
+  [path_groups]
+  +---+------------+--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------+
+  | # | path_group | corner_count | setup                                                                                                                                                                                                           | hold                                                                                                                            |
+  +---+------------+--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------+
+  | 1 | clock      | 13           | {"worst_wns": 8.783, "worst_wns_corner": "MAX_125/Cworst", "worst_tns": 0, "worst_tns_corner": "MAX_125/Cworst", "minimum_frequency_mhz": 89, "minimum_frequency_mhz_corner": "MAX_125/Cworst", "nvp_total": 0} | {"worst_wns": 0.089, "worst_wns_corner": "MIN_m40/Cbest", "worst_tns": 0, "worst_tns_corner": "MAX_125/Cworst", "nvp_total": 0} |
+  +---+------------+--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------+
+2026-11-29 03:02:54,347 - NPC_standalone - INFO - 
+metrics - 
++-------------------------------+-------+
+| Key                           | Value |
++-------------------------------+-------+
+| Tool                          | ecc   |
+| harden_gds_exists             | 1     |
+| harden_lef_exists             | 1     |
+| harden_lib_exists             | 1     |
+| harden_artifact_missing_count | 0     |
++-------------------------------+-------+
+2026-11-29 03:03:40,546 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.29    |
+| Core util        | 0.3     |
+| Total io pins    | 279     |
+| Total instances  | 5356    |
+| Total nets       | 4331    |
++------------------+---------+
+2026-11-29 03:03:40,599 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 5466    |
+| Total nets       | 4441    |
+| Max fanout       | 32      |
++------------------+---------+
+2026-11-29 03:03:40,685 - NPC_standalone - INFO - 
+metrics - 
++------------------+------------+
+| Key              | Value      |
++------------------+------------+
+| Tool             | dreamplace |
+| Die area [μm^2]  | 55178      |
+| Core area [μm^2] | 53314.8    |
+| Die width [um]   | 234.8      |
+| Die height [um]  | 235        |
+| Die util         | 0.3        |
+| Core util        | 0.31       |
+| Total io pins    | 279        |
+| Total instances  | 5466       |
+| Total nets       | 4441       |
++------------------+------------+
+
+[place_map_metrics]
++------------------------+------------------------------------------------------------------------------+
+| Key                    | Value                                                                        |
++------------------------+------------------------------------------------------------------------------+
+| schema_version         | 1                                                                            |
+| source_file            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/place.map.json |
+| top_average_definition | mean of the highest 5 percent of valid bins                                  |
+| high_bin_definition    | valid bins at or above 90 percent of the map peak                            |
++------------------------+------------------------------------------------------------------------------+
+
+  [maps]
+  +----+------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------+-----------+-----------+--------------+-------------+---------------+----------------------+----------+-----------------------+-----------------------+----------------+------------------------+
+  | #  | group      | metric              | direction  | source_file                                                                                                        | available | row_count | column_count | value_count | nonzero_count | nonzero_ratio        | max      | top_5_percent_average | high_bin_threshold    | high_bin_count | high_bin_ratio         |
+  +----+------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------+-----------+-----------+--------------+-------------+---------------+----------------------+----------+-----------------------+-----------------------+----------------+------------------------+
+  | 1  | congestion | egr                 | horizontal | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_horizontal_overflow.csv | true      | 167       | 167          | 27889       | 48            | 0.001721108680841909 | 9        | 0.09032258064516129   | 8.1                   | 1              | 3.58564308508731e-05   |
+  | 2  | congestion | egr                 | union      | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_union_overflow.csv      | true      | 167       | 167          | 27889       | 658           | 0.023593531499874504 | 16       | 1.2344086021505376    | 14.4                  | 3              | 0.00010756929255261931 |
+  | 3  | congestion | egr                 | vertical   | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/egr_congestion_map/place_egr_vertical_overflow.csv   | true      | 167       | 167          | 27889       | 618           | 0.02215927426583958  | 16       | 1.1440860215053763    | 14.4                  | 3              | 0.00010756929255261931 |
+  | 4  | congestion | lutrudy             | horizontal | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_horizontal.csv               | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.004975 | 0.0037885862068965507 | 0.004477500000000001  | 2              | 0.0017301038062283738  |
+  | 5  | congestion | lutrudy             | union      | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_union.csv                    | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.008671 | 0.007029999999999997  | 0.0078039             | 6              | 0.005190311418685121   |
+  | 6  | congestion | lutrudy             | vertical   | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_lut_rudy_vertical.csv                 | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.003985 | 0.003308431034482759  | 0.0035865             | 8              | 0.006920415224913495   |
+  | 7  | congestion | rudy                | horizontal | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_horizontal.csv                   | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.003944 | 0.002996810344827586  | 0.0035495999999999995 | 2              | 0.0017301038062283738  |
+  | 8  | congestion | rudy                | union      | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_union.csv                        | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.006865 | 0.005581999999999998  | 0.0061785             | 7              | 0.006055363321799308   |
+  | 9  | congestion | rudy                | vertical   | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/RUDY_map/place_rudy_vertical.csv                     | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 0.003218 | 0.0026725689655172414 | 0.0028962             | 7              | 0.006055363321799308   |
+  | 10 | cell       | allcell_density     |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allcell_density.csv                | true      | 34        | 34           | 1156        | 1124          | 0.972318339100346    | 0.604898 | 0.49650946551724146   | 0.5444082             | 5              | 0.004325259515570935   |
+  | 11 | cell       | macro_density       |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_macro_density.csv                  | true      | 34        | 34           | 1156        | 0             | 0.0                  | 0        | 0.0                   | 0.0                   | 0              | 0.0                    |
+  | 12 | cell       | stdcell_density     |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_stdcell_density.csv                | true      | 34        | 34           | 1156        | 1063          | 0.9195501730103807   | 0.604898 | 0.4907530172413795    | 0.5444082             | 5              | 0.004325259515570935   |
+  | 13 | margin     | horizontal          |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_horizontal_margin.csv               | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 230800   | 230800.0              | 207720.0              | 1156           | 1.0                    |
+  | 14 | margin     | union               |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_union_margin.csv                    | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 461800   | 461800.0              | 415620.0              | 1156           | 1.0                    |
+  | 15 | margin     | vertical            |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/margin_map/place_vertical_margin.csv                 | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 231000   | 231000.0              | 207900.0              | 1156           | 1.0                    |
+  | 16 | net        | allnet_density      |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allnet_density.csv                 | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 251      | 230.8448275862069     | 225.9                 | 40             | 0.03460207612456748    |
+  | 17 | net        | global_net_density  |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_global_net_density.csv             | true      | 34        | 34           | 1156        | 1156          | 1.0                  | 249      | 229.32758620689654    | 224.1                 | 38             | 0.0328719723183391     |
+  | 18 | net        | local_net_density   |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_local_net_density.csv              | true      | 34        | 34           | 1156        | 452           | 0.39100346020761245  | 6        | 3.603448275862069     | 5.4                   | 1              | 0.0008650519031141869  |
+  | 19 | pin        | allcell_pin_density |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_allcell_pin_density.csv            | true      | 34        | 34           | 1156        | 1121          | 0.9697231833910035   | 67       | 53.224137931034484    | 60.300000000000004    | 4              | 0.0034602076124567475  |
+  | 20 | pin        | macro_pin_density   |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_macro_pin_density.csv              | true      | 34        | 34           | 1156        | 0             | 0.0                  | 0        | 0.0                   | 0.0                   | 0              | 0.0                    |
+  | 21 | pin        | stdcell_pin_density |            | /home/utg/ysyx-workbench/NPC/ws_0001/place_dreamplace/feature/density_map/place_stdcell_pin_density.csv            | true      | 34        | 34           | 1156        | 1059          | 0.9160899653979239   | 67       | 51.827586206896555    | 60.300000000000004    | 4              | 0.0034602076124567475  |
+  +----+------------+---------------------+------------+--------------------------------------------------------------------------------------------------------------------+-----------+-----------+--------------+-------------+---------------+----------------------+----------+-----------------------+-----------------------+----------------+------------------------+
+
++-------------------------------------+----------------------+
+| Key                                 | Value                |
++-------------------------------------+----------------------+
+| HPWL                                | 137172.882           |
+| GRWL                                | 189022               |
+| FLUTE                               | 189389.651           |
+| place_congestion_egr_overflow_total | 1722                 |
+| place_congestion_egr_overflow_max   | 16                   |
+| place_rudy_utilization_max          | 0.006864999886602163 |
+| place_lutrudy_utilization_max       | 0.00867099966853857  |
++-------------------------------------+----------------------+
+2026-11-29 03:03:40,739 - NPC_standalone - INFO - 
+metrics - 
++-------------------------+---------+
+| Key                     | Value   |
++-------------------------+---------+
+| Tool                    | ecc     |
+| Die area [μm^2]         | 55178   |
+| Core area [μm^2]        | 53314.8 |
+| Die width [um]          | 234.8   |
+| Die height [um]         | 235     |
+| Die util                | 0.3     |
+| Core util               | 0.31    |
+| Total io pins           | 279     |
+| Total instances         | 5472    |
+| Total nets              | 4447    |
+| buffer_num              | 6       |
+| buffer_area             | 16.8    |
+| clock_path_max_buffer   | 2       |
+| clock_path_min_buffer   | 2       |
+| total_clock_wirelength  | 1415282 |
+| max_clock_wirelength    | 294366  |
+| max_level_of_clock_tree | 2       |
++-------------------------+---------+
+2026-11-29 03:03:40,794 - NPC_standalone - INFO - 
+metrics - 
++------------------+------------+
+| Key              | Value      |
++------------------+------------+
+| Tool             | dreamplace |
+| Die area [μm^2]  | 55178      |
+| Core area [μm^2] | 53314.8    |
+| Die width [um]   | 234.8      |
+| Die height [um]  | 235        |
+| Die util         | 0.3        |
+| Core util        | 0.31       |
+| Total io pins    | 279        |
+| Total instances  | 5472       |
+| Total nets       | 4447       |
++------------------+------------+
+2026-11-29 03:03:40,851 - NPC_standalone - INFO - 
+metrics - 
++------------------+------------+
+| Key              | Value      |
++------------------+------------+
+| Tool             | ecc        |
+| Die area [μm^2]  | 55178      |
+| Core area [μm^2] | 53314.8    |
+| Die width [um]   | 234.8      |
+| Die height [um]  | 235        |
+| Die util         | 0.3        |
+| Core util        | 0.31       |
+| Total io pins    | 279        |
+| Total instances  | 5472       |
+| Total nets       | 4447       |
+| wire_len         | 200121.881 |
+| num_via          | 29410      |
++------------------+------------+
+
+[route_layer_metrics]
++--------------------+------------------------------------------------------------------------+
+| Key                | Value                                                                  |
++--------------------+------------------------------------------------------------------------+
+| schema_version     | 1                                                                      |
+| source_file        | /home/utg/ysyx-workbench/NPC/ws_0001/route_ecc/feature/route.step.json |
+| final_dr_iteration | 3                                                                      |
++--------------------+------------------------------------------------------------------------+
+
+  [layers]
+  +---+-------+-------------+----------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+  | # | layer | layer_index | la                                                                                     | dr                                                                                                |
+  +---+-------+-------------+----------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+  | 1 | 0     | 0           | {"demand": 0, "overflow": 0, "wirelength": 0, "via_count": 0}                          | {"wirelength": 0, "via_count": 0, "violation_count": 0, "patch_count": 0}                         |
+  | 2 | 1     | 1           | {"demand": 24839, "overflow": 0, "wirelength": 43541.40000000177, "via_count": 0}      | {"wirelength": 48961.216999999924, "via_count": 0, "violation_count": 0, "patch_count": 69}       |
+  | 3 | 2     | 2           | {"demand": 29091, "overflow": 0, "wirelength": 52607.500000003456, "via_count": 19574} | {"wirelength": 55743.801999998985, "via_count": 21003, "violation_count": 0, "patch_count": 1372} |
+  | 4 | 3     | 3           | {"demand": 37068, "overflow": 1, "wirelength": 51991.600000000515, "via_count": 5437}  | {"wirelength": 52003.148999999656, "via_count": 5454, "violation_count": 0, "patch_count": 968}   |
+  | 5 | 4     | 4           | {"demand": 32532, "overflow": 1, "wirelength": 45565.799999999945, "via_count": 3450}  | {"wirelength": 43413.71299999977, "via_count": 2953, "violation_count": 0, "patch_count": 1}      |
+  | 6 | 5     | 5           | {"demand": 0, "overflow": 0, "wirelength": 0, "via_count": 0}                          | {"wirelength": 0, "via_count": 0, "violation_count": 0, "patch_count": 0}                         |
+  | 7 | 6     | 6           | {"demand": 0, "overflow": 0, "wirelength": 0, "via_count": 0}                          | {"wirelength": 0, "via_count": 0, "violation_count": 0, "patch_count": 0}                         |
+  +---+-------+-------------+----------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------+
+
++--------------------------------+--------------------+
+| Key                            | Value              |
++--------------------------------+--------------------+
+| route_la_total_overflow        | 2                  |
+| route_la_total_demand          | 123530             |
+| route_dr_total_violation_count | 0                  |
+| route_dr_total_patch_count     | 2410               |
+| route_dr_total_wirelength      | 200121.88100000905 |
+| route_dr_total_via_count       | 29410              |
++--------------------------------+--------------------+
+2026-11-29 03:03:40,903 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 5472    |
+| Total nets       | 4447    |
+| drc_num          | 0       |
++------------------+---------+
+2026-11-29 03:03:40,956 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 5472    |
+| Total nets       | 4447    |
+| lvs_count        | 0       |
++------------------+---------+
+2026-11-29 03:03:41,008 - NPC_standalone - INFO - 
+metrics - 
++------------------+---------+
+| Key              | Value   |
++------------------+---------+
+| Tool             | ecc     |
+| Die area [μm^2]  | 55178   |
+| Core area [μm^2] | 53314.8 |
+| Die width [um]   | 234.8   |
+| Die height [um]  | 235     |
+| Die util         | 0.3     |
+| Core util        | 0.31    |
+| Total io pins    | 279     |
+| Total instances  | 16607   |
+| Total nets       | 4447    |
++------------------+---------+
+2026-11-29 03:03:41,059 - NPC_standalone - INFO - 
+metrics - 
++-----------------------------------+---------------+
+| Key                               | Value         |
++-----------------------------------+---------------+
+| Tool                              | ecc           |
+| Die area [μm^2]                   | 55178         |
+| Core area [μm^2]                  | 53314.8       |
+| Die width [um]                    | 234.8         |
+| Die height [um]                   | 235           |
+| Die util                          | 0.3           |
+| Core util                         | 0.31          |
+| Total io pins                     | 279           |
+| Total instances                   | 16607         |
+| Total nets                        | 4447          |
+| rcx_spef_file_count               | 9             |
+| rcx_expected_corner_count         | 9             |
+| rcx_missing_corner_count          | 0             |
+| rcx_output_def_exists             | 1             |
+| rcx_output_gds_exists             | 1             |
+| rcx_spef_parse_failure_count      | 0             |
+| rcx_worst_total_capacitance_ff    | 26813.501842  |
+| rcx_worst_coupling_capacitance_ff | 14101.532586  |
+| rcx_worst_total_resistance_ohm    | 331688.928349 |
++-----------------------------------+---------------+
+
+[rcx_electrical_corner_metrics]
++-------------------------------+---------------+
+| Key                           | Value         |
++-------------------------------+---------------+
+| schema_version                | 1             |
+| parsed_corner_count           | 9             |
+| parse_failure_count           | 0             |
+| worst_total_capacitance_ff    | 26813.501842  |
+| worst_coupling_capacitance_ff | 14101.532586  |
+| worst_total_resistance_ohm    | 331688.928349 |
++-------------------------------+---------------+
+
+  [coverage]
+  +---------------------+-------+
+  | Key                 | Value |
+  +---------------------+-------+
+  | status              | pass  |
+  | expected_count      | 9     |
+  | available_count     | 9     |
+  | missing_count       | 0     |
+  | unparseable_count   | 0     |
+  | missing_corners     | []    |
+  | unparseable_corners | []    |
+  +---------------------+-------+
+
+  [rc_corners]
+  +---+--------------+--------------+--------------+--------+----------------------+-------------------------+----------------------+
+  | # | rc_corner    | label        | availability | reason | total_capacitance_ff | coupling_capacitance_ff | total_resistance_ohm |
+  +---+--------------+--------------+--------------+--------+----------------------+-------------------------+----------------------+
+  | 1 | Cbest_125C   | Cbest_125C   | available    |        | 22169.203217         | 12493.902694            | 261074.534618        |
+  | 2 | Cbest_m40C   | Cbest_m40C   | available    |        | 22169.203217         | 12493.902694            | 168337.773567        |
+  | 3 | Cworst_125C  | Cworst_125C  | available    |        | 26813.501842         | 13722.60792             | 252153.246953        |
+  | 4 | Cworst_m40C  | Cworst_m40C  | available    |        | 26813.501842         | 13722.60792             | 165929.887409        |
+  | 5 | RCbest_125C  | RCbest_125C  | available    |        | 24738.85871          | 14101.532586            | 200658.008849        |
+  | 6 | RCbest_m40C  | RCbest_m40C  | available    |        | 24738.85871          | 14101.532586            | 137351.277345        |
+  | 7 | RCworst_125C | RCworst_125C | available    |        | 22862.228965         | 12092.03544             | 331688.928349        |
+  | 8 | RCworst_m40C | RCworst_m40C | available    |        | 22862.228965         | 12092.03544             | 203333.077933        |
+  | 9 | TYPICAL_25C  | TYPICAL_25C  | available    |        | 23844.437455         | 13018.668092            | 202488.608888        |
+  +---+--------------+--------------+--------------+--------+----------------------+-------------------------+----------------------+
+2026-11-29 03:03:41,155 - NPC_standalone - INFO - 
+metrics - 
++----------------------------+------------------------+
+| Key                        | Value                  |
++----------------------------+------------------------+
+| Tool                       | ecc                    |
+| Die area [μm^2]            | 55178                  |
+| Core area [μm^2]           | 53314.8                |
+| Die width [um]             | 234.8                  |
+| Die height [um]            | 235                    |
+| Die util                   | 0.3                    |
+| Core util                  | 0.31                   |
+| Total io pins              | 279                    |
+| Total instances            | 16607                  |
+| Total nets                 | 4447                   |
+| max_WNS                    | 8.783                  |
+| max_TNS                    | 0                      |
+| min_WNS                    | 0.089                  |
+| min_TNS                    | 0                      |
+| Frequency [MHz]            | 89                     |
+| setup_violation_count      | 0                      |
+| hold_violation_count       | 0                      |
+| sta_corner_count           | 13                     |
+| sta_expected_corner_count  | 13                     |
+| sta_missing_corner_count   | 0                      |
+| sta_corner_scope           | all_configured_corners |
+| sta_worst_setup_corner     | MAX_125/Cworst         |
+| sta_worst_setup_tns_corner | MAX_125/Cworst         |
+| sta_worst_hold_corner      | MIN_m40/RCworst        |
+| sta_worst_hold_tns_corner  | MAX_125/Cworst         |
+| sta_worst_frequency_corner | MAX_125/Cworst         |
++----------------------------+------------------------+
+
+[sta_path_group_metrics]
++----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Key            | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
++----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| schema_version | 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| source_files   | [/home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/TYP_25/TYPICAL/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cbest/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCbest/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCworst/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cbest/qor_summary.json, /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCbest/qor_summary.json] |
++----------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+  [records]
+  +----+-----------------+------------+---------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------+------------------------------------+
+  | #  | corner          | path_group | source_file                                                                           | corner_context                                                                                                                                                                                       | setup                                                     | hold                               |
+  +----+-----------------+------------+---------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------+------------------------------------+
+  | 1  | MAX_125/Cworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/Cworst/qor_summary.json  | {"sta_corner": "MAX_125/Cworst", "configured_role": "MAX", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": 125, "rc_corner": "Cworst", "label": "MAX - SS - 1.08 V - 125 C - Cworst"}    | {"wns": 8.783, "tns": 0, "nvp": 0, "frequency_mhz": 89}   | {"wns": 0.272, "tns": 0, "nvp": 0} |
+  | 2  | MAX_125/RCworst | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MAX_125/RCworst/qor_summary.json | {"sta_corner": "MAX_125/RCworst", "configured_role": "MAX", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": 125, "rc_corner": "RCworst", "label": "MAX - SS - 1.08 V - 125 C - RCworst"} | {"wns": 9.94, "tns": 0, "nvp": 0, "frequency_mhz": 99}    | {"wns": 0.268, "tns": 0, "nvp": 0} |
+  | 3  | MIN_m40/Cbest   | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cbest/qor_summary.json   | {"sta_corner": "MIN_m40/Cbest", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "Cbest", "label": "MIN - FF - 1.32 V - -40 C - Cbest"}       | {"wns": 17.286, "tns": 0, "nvp": 0, "frequency_mhz": 368} | {"wns": 0.089, "tns": 0, "nvp": 0} |
+  | 4  | MIN_m40/Cworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/Cworst/qor_summary.json  | {"sta_corner": "MIN_m40/Cworst", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "Cworst", "label": "MIN - FF - 1.32 V - -40 C - Cworst"}    | {"wns": 16.985, "tns": 0, "nvp": 0, "frequency_mhz": 332} | {"wns": 0.091, "tns": 0, "nvp": 0} |
+  | 5  | MIN_m40/RCbest  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCbest/qor_summary.json  | {"sta_corner": "MIN_m40/RCbest", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "RCbest", "label": "MIN - FF - 1.32 V - -40 C - RCbest"}    | {"wns": 17.128, "tns": 0, "nvp": 0, "frequency_mhz": 348} | {"wns": 0.09, "tns": 0, "nvp": 0}  |
+  | 6  | MIN_m40/RCworst | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/MIN_m40/RCworst/qor_summary.json | {"sta_corner": "MIN_m40/RCworst", "configured_role": "MIN", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": -40, "rc_corner": "RCworst", "label": "MIN - FF - 1.32 V - -40 C - RCworst"} | {"wns": 17.239, "tns": 0, "nvp": 0, "frequency_mhz": 362} | {"wns": 0.089, "tns": 0, "nvp": 0} |
+  | 7  | ML_125/Cbest    | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cbest/qor_summary.json    | {"sta_corner": "ML_125/Cbest", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "Cbest", "label": "ML - FF - 1.32 V - 125 C - Cbest"}          | {"wns": 16.719, "tns": 0, "nvp": 0, "frequency_mhz": 305} | {"wns": 0.1, "tns": 0, "nvp": 0}   |
+  | 8  | ML_125/Cworst   | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/Cworst/qor_summary.json   | {"sta_corner": "ML_125/Cworst", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "Cworst", "label": "ML - FF - 1.32 V - 125 C - Cworst"}       | {"wns": 16.328, "tns": 0, "nvp": 0, "frequency_mhz": 272} | {"wns": 0.102, "tns": 0, "nvp": 0} |
+  | 9  | ML_125/RCbest   | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCbest/qor_summary.json   | {"sta_corner": "ML_125/RCbest", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "RCbest", "label": "ML - FF - 1.32 V - 125 C - RCbest"}       | {"wns": 16.515, "tns": 0, "nvp": 0, "frequency_mhz": 287} | {"wns": 0.101, "tns": 0, "nvp": 0} |
+  | 10 | ML_125/RCworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/ML_125/RCworst/qor_summary.json  | {"sta_corner": "ML_125/RCworst", "configured_role": "ML", "process_corner": "FF", "voltage_v": 1.32, "temperature_c": 125, "rc_corner": "RCworst", "label": "ML - FF - 1.32 V - 125 C - RCworst"}    | {"wns": 16.657, "tns": 0, "nvp": 0, "frequency_mhz": 299} | {"wns": 0.101, "tns": 0, "nvp": 0} |
+  | 11 | TYP_25/TYPICAL  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/TYP_25/TYPICAL/qor_summary.json  | {"sta_corner": "TYP_25/TYPICAL", "configured_role": "TYP", "process_corner": "TT", "voltage_v": 1.2, "temperature_c": 25, "rc_corner": "TYPICAL", "label": "TYP - TT - 1.2 V - 25 C - TYPICAL"}      | {"wns": 15.182, "tns": 0, "nvp": 0, "frequency_mhz": 208} | {"wns": 0.144, "tns": 0, "nvp": 0} |
+  | 12 | WCL_m40/Cworst  | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/Cworst/qor_summary.json  | {"sta_corner": "WCL_m40/Cworst", "configured_role": "WCL", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": -40, "rc_corner": "Cworst", "label": "WCL - SS - 1.08 V - -40 C - Cworst"}    | {"wns": 9.026, "tns": 0, "nvp": 0, "frequency_mhz": 91}   | {"wns": 0.265, "tns": 0, "nvp": 0} |
+  | 13 | WCL_m40/RCworst | clock      | /home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/feature/WCL_m40/RCworst/qor_summary.json | {"sta_corner": "WCL_m40/RCworst", "configured_role": "WCL", "process_corner": "SS", "voltage_v": 1.08, "temperature_c": -40, "rc_corner": "RCworst", "label": "WCL - SS - 1.08 V - -40 C - RCworst"} | {"wns": 10.064, "tns": 0, "nvp": 0, "frequency_mhz": 101} | {"wns": 0.262, "tns": 0, "nvp": 0} |
+  +----+-----------------+------------+---------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------+------------------------------------+
+
+  [path_groups]
+  +---+------------+--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------+
+  | # | path_group | corner_count | setup                                                                                                                                                                                                           | hold                                                                                                                            |
+  +---+------------+--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------+
+  | 1 | clock      | 13           | {"worst_wns": 8.783, "worst_wns_corner": "MAX_125/Cworst", "worst_tns": 0, "worst_tns_corner": "MAX_125/Cworst", "minimum_frequency_mhz": 89, "minimum_frequency_mhz_corner": "MAX_125/Cworst", "nvp_total": 0} | {"worst_wns": 0.089, "worst_wns_corner": "MIN_m40/Cbest", "worst_tns": 0, "worst_tns_corner": "MAX_125/Cworst", "nvp_total": 0} |
+  +---+------------+--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------+
+2026-11-29 03:03:41,255 - NPC_standalone - INFO - 
+metrics - 
++-------------------------------+-------+
+| Key                           | Value |
++-------------------------------+-------+
+| Tool                          | ecc   |
+| harden_gds_exists             | 1     |
+| harden_lef_exists             | 1     |
+| harden_lib_exists             | 1     |
+| harden_artifact_missing_count | 0     |
++-------------------------------+-------+

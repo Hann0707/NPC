@@ -1,0 +1,28 @@
+Design : NPC_standalone
+Operating Conditions: ICS_N55_H7BL_ff_mos_RCbest_1.32_-40
+Analysis Effort : low
+Wire Load Model : ZeroWireload
+Global Operating Voltage = 1.32
+
+Dynamic Power Units = 1mW
+Leakage Power Units = 1nW
+
+Cell Internal Power  =  142.6867 uW
+Net Switching Power  =  117.6314 uW
+Total Dynamic Power  =  260.3182 uW
+Cell Leakage Power   =   20.7171 uW
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network  2.7707e-02        2.8904e-02           54.3454        5.6665e-02  (  20.16%)  i
+register       7.9935e-02        1.7136e-03          597.8828        8.2247e-02  (  29.27%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  3.5044e-02        8.7014e-02        20064.8969            0.1421  (  50.57%)
+--------------------------------------------------------------------------------------------------
+Total              0.1427 mW         0.1176 mW     20717.1252 nW         0.2810 mW
+
+i - Including register clock pin internal power

@@ -1,0 +1,23 @@
+{
+    "CTS": {
+        "buffer_area": 16.8,
+        "buffer_num": 6,
+        "clock_path_max_buffer": 2,
+        "clock_path_min_buffer": 2,
+        "max_clock_wirelength": 294366,
+        "max_level_of_clock_tree": 2,
+        "total_clock_wirelength": 1415282.0
+    },
+    "run": {
+        "state": "Success",
+        "runtime_seconds": 22.21,
+        "peak_memory_mb": 984.57
+    },
+    "constraints": {
+        "sdc": {
+            "availability": "available",
+            "sha256": "550154a17cc8b663c69d2d1840cf15973786b9b996fc353bc0832a81a90583c5",
+            "size_bytes": 254
+        }
+    }
+}

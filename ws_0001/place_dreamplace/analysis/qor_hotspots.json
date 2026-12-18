@@ -1,0 +1,69 @@
+{
+    "schema_version": 3,
+    "analysis_revision": "quality-gates-v4",
+    "tool": "dreamplace",
+    "step": "place",
+    "design": "NPC_standalone",
+    "hotspots": [
+        {
+            "kind": "congestion",
+            "severity": "warning",
+            "metric_id": "place_congestion_egr_overflow_max",
+            "display_name": "Place EGR Overflow Max",
+            "value": 16,
+            "unit": "count",
+            "category": "routability_physical",
+            "source": {
+                "kind": "feature",
+                "path": "feature/place.map.json",
+                "selector": "/Congestion/overflow/max/union"
+            },
+            "description": "Placement EGR overflow peak is present."
+        },
+        {
+            "kind": "congestion",
+            "severity": "warning",
+            "metric_id": "place_congestion_egr_overflow_total",
+            "display_name": "Place EGR Overflow Total",
+            "value": 1722,
+            "unit": "count",
+            "category": "routability_physical",
+            "source": {
+                "kind": "feature",
+                "path": "feature/place.map.json",
+                "selector": "/Congestion/overflow/total/union"
+            },
+            "description": "Placement EGR overflow is present."
+        },
+        {
+            "kind": "congestion",
+            "severity": "warning",
+            "metric_id": "place_lutrudy_utilization_max",
+            "display_name": "Place LUT-RUDY Utilization Max",
+            "value": 0.00867099966853857,
+            "unit": "ratio",
+            "category": "routability_physical",
+            "source": {
+                "kind": "feature",
+                "path": "feature/place.map.json",
+                "selector": "/Congestion/utilization/lutrudy/max/union"
+            },
+            "description": "Placement LUT-RUDY utilization peak is present."
+        },
+        {
+            "kind": "congestion",
+            "severity": "warning",
+            "metric_id": "place_rudy_utilization_max",
+            "display_name": "Place RUDY Utilization Max",
+            "value": 0.006864999886602163,
+            "unit": "ratio",
+            "category": "routability_physical",
+            "source": {
+                "kind": "feature",
+                "path": "feature/place.map.json",
+                "selector": "/Congestion/utilization/rudy/max/union"
+            },
+            "description": "Placement RUDY utilization peak is present."
+        }
+    ]
+}

@@ -1,0 +1,444 @@
+{
+    "Design Information": {
+        "design_name": "NPC_standalone",
+        "design_version": "5.8",
+        "eda_tool": "ecc",
+        "eda_version": "V23.03-OS-01",
+        "flow_memory": "0.000000 MB",
+        "flow_runtime": "0.000000 s",
+        "flow_stage": "iDB - ECC Database"
+    },
+    "Design Layout": {
+        "core_area": 53314.8,
+        "core_bounding_height": 231.0,
+        "core_bounding_width": 230.8,
+        "core_usage": 0.29957911372184753,
+        "design_dbu": 1000,
+        "die_area": 55178.0,
+        "die_bounding_height": 235.0,
+        "die_bounding_width": 234.8,
+        "die_usage": 0.28946319222450256
+    },
+    "Design Statis": {
+        "num_instances": 5356,
+        "num_iopins": 279,
+        "num_layers": 20,
+        "num_layers_cut": 7,
+        "num_layers_routing": 7,
+        "num_nets": 4331,
+        "num_pdn": 2
+    },
+    "Instances": {
+        "clock": {
+            "area": 0.0,
+            "area_ratio": 0.0,
+            "core_usage": 0.0,
+            "die_usage": 0.0,
+            "num": 0,
+            "num_ratio": 0.0,
+            "pin_num": 0,
+            "pin_ratio": 0.0
+        },
+        "iopads": {
+            "area": 0.0,
+            "area_ratio": 0.0,
+            "core_usage": 0.0,
+            "die_usage": 0.0,
+            "num": 0,
+            "num_ratio": 0.0,
+            "pin_num": 0,
+            "pin_ratio": 0.0
+        },
+        "logic": {
+            "area": 15972.04,
+            "area_ratio": 0.9305004369356249,
+            "core_usage": 0.29957985399926473,
+            "die_usage": 0.2894639167784262,
+            "num": 4226,
+            "num_ratio": 0.7890216579536968,
+            "pin_num": 18344,
+            "pin_ratio": 1.0
+        },
+        "macros": {
+            "area": 0.0,
+            "area_ratio": 0.0,
+            "core_usage": 0.0,
+            "die_usage": 0.0,
+            "num": 0,
+            "num_ratio": 0.0,
+            "pin_num": 0,
+            "pin_ratio": 0.0
+        },
+        "total": {
+            "area": 17165.0,
+            "area_ratio": 1.0,
+            "core_usage": 0.3219556295812795,
+            "die_usage": 0.3110841277320671,
+            "num": 5356,
+            "num_ratio": 1.0,
+            "pin_num": 18344,
+            "pin_ratio": 1.0
+        }
+    },
+    "Layers": {
+        "cut_layers": [
+            {
+                "layer_name": "VIA1",
+                "layer_order": 8,
+                "via_num": 2407,
+                "via_ratio": 0.3149699031667103
+            },
+            {
+                "layer_name": "VIA2",
+                "layer_order": 10,
+                "via_num": 2407,
+                "via_ratio": 0.3149699031667103
+            },
+            {
+                "layer_name": "VIA3",
+                "layer_order": 12,
+                "via_num": 2407,
+                "via_ratio": 0.3149699031667103
+            },
+            {
+                "layer_name": "VIA4",
+                "layer_order": 14,
+                "via_num": 421,
+                "via_ratio": 0.055090290499869146
+            },
+            {
+                "layer_name": "T4V2",
+                "layer_order": 16,
+                "via_num": 0,
+                "via_ratio": 0.0
+            },
+            {
+                "layer_name": "RV",
+                "layer_order": 18,
+                "via_num": 0,
+                "via_ratio": 0.0
+            }
+        ],
+        "num_layers": 20,
+        "num_layers_cut": 7,
+        "num_layers_routing": 7,
+        "routing_layers": [
+            {
+                "layer_name": "MET1",
+                "layer_order": 7,
+                "patch_num": 0,
+                "wire_len": 0.0,
+                "wire_num": 0,
+                "wire_ratio": 0.0
+            },
+            {
+                "layer_name": "MET2",
+                "layer_order": 9,
+                "patch_num": 0,
+                "wire_len": 0.0,
+                "wire_num": 0,
+                "wire_ratio": 0.0
+            },
+            {
+                "layer_name": "MET3",
+                "layer_order": 11,
+                "patch_num": 0,
+                "wire_len": 0.0,
+                "wire_num": 0,
+                "wire_ratio": 0.0
+            },
+            {
+                "layer_name": "MET4",
+                "layer_order": 13,
+                "patch_num": 0,
+                "wire_len": 0.0,
+                "wire_num": 0,
+                "wire_ratio": 0.0
+            },
+            {
+                "layer_name": "MET5",
+                "layer_order": 15,
+                "patch_num": 0,
+                "wire_len": 0.0,
+                "wire_num": 0,
+                "wire_ratio": 0.0
+            },
+            {
+                "layer_name": "T4M2",
+                "layer_order": 17,
+                "patch_num": 0,
+                "wire_len": 0.0,
+                "wire_num": 0,
+                "wire_ratio": 0.0
+            },
+            {
+                "layer_name": "RDL",
+                "layer_order": 19,
+                "patch_num": 0,
+                "wire_len": 0.0,
+                "wire_num": 0,
+                "wire_ratio": 0.0
+            }
+        ]
+    },
+    "Macros": null,
+    "Macros Statis": null,
+    "Nets": {
+        "num_clock": 0,
+        "num_patch": 0,
+        "num_pins": 18623,
+        "num_segment": 0,
+        "num_signal": 4331,
+        "num_total": 4331,
+        "num_via": 0,
+        "num_wire": 0,
+        "ratio_clock": null,
+        "ratio_signal": null,
+        "wire_len": 0.0,
+        "wire_len_clock": 0.0,
+        "wire_len_signal": 0.0
+    },
+    "Pins": {
+        "max_fanout": 32,
+        "pin_distribution": [
+            {
+                "inst_num": 1130,
+                "inst_ratio": 0.21097834204630322,
+                "net_num": 32,
+                "net_ratio": 0.0073885938582313555,
+                "pin_num": 0
+            },
+            {
+                "inst_num": 1,
+                "inst_ratio": 0.00018670649738610905,
+                "net_num": 0,
+                "net_ratio": 0.0,
+                "pin_num": 1
+            },
+            {
+                "inst_num": 36,
+                "inst_ratio": 0.006721433905899925,
+                "net_num": 2371,
+                "net_ratio": 0.5474486261833295,
+                "pin_num": 2
+            },
+            {
+                "inst_num": 1562,
+                "inst_ratio": 0.2916355489171023,
+                "net_num": 387,
+                "net_ratio": 0.08935580697298545,
+                "pin_num": 3
+            },
+            {
+                "inst_num": 1008,
+                "inst_ratio": 0.1882001493651979,
+                "net_num": 1125,
+                "net_ratio": 0.2597552528284461,
+                "pin_num": 4
+            },
+            {
+                "inst_num": 851,
+                "inst_ratio": 0.1588872292755788,
+                "net_num": 88,
+                "net_ratio": 0.020318633110136226,
+                "pin_num": 5
+            },
+            {
+                "inst_num": 78,
+                "inst_ratio": 0.014563106796116505,
+                "net_num": 54,
+                "net_ratio": 0.012468252135765412,
+                "pin_num": 6
+            },
+            {
+                "inst_num": 690,
+                "inst_ratio": 0.12882748319641524,
+                "net_num": 59,
+                "net_ratio": 0.01362271992611406,
+                "pin_num": 7
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 35,
+                "net_ratio": 0.008081274532440544,
+                "pin_num": 8
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 19,
+                "net_ratio": 0.004386977603324867,
+                "pin_num": 9
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 9,
+                "net_ratio": 0.0020780420226275687,
+                "pin_num": 10
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 15,
+                "net_ratio": 0.0034634033710459478,
+                "pin_num": 11
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 6,
+                "net_ratio": 0.001385361348418379,
+                "pin_num": 12
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 4,
+                "net_ratio": 0.0009235742322789194,
+                "pin_num": 13
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 3,
+                "net_ratio": 0.0006926806742091896,
+                "pin_num": 14
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 1,
+                "net_ratio": 0.00023089355806972986,
+                "pin_num": 15
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 1,
+                "net_ratio": 0.00023089355806972986,
+                "pin_num": 16
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 1,
+                "net_ratio": 0.00023089355806972986,
+                "pin_num": 17
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 3,
+                "net_ratio": 0.0006926806742091896,
+                "pin_num": 18
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 2,
+                "net_ratio": 0.0004617871161394597,
+                "pin_num": 19
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 5,
+                "net_ratio": 0.0011544677903486493,
+                "pin_num": 20
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 5,
+                "net_ratio": 0.0011544677903486493,
+                "pin_num": 21
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 4,
+                "net_ratio": 0.0009235742322789194,
+                "pin_num": 22
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 2,
+                "net_ratio": 0.0004617871161394597,
+                "pin_num": 23
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 0,
+                "net_ratio": 0.0,
+                "pin_num": 24
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 2,
+                "net_ratio": 0.0004617871161394597,
+                "pin_num": 25
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 3,
+                "net_ratio": 0.0006926806742091896,
+                "pin_num": 26
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 1,
+                "net_ratio": 0.00023089355806972986,
+                "pin_num": 27
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 1,
+                "net_ratio": 0.00023089355806972986,
+                "pin_num": 28
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 1,
+                "net_ratio": 0.00023089355806972986,
+                "pin_num": 29
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 1,
+                "net_ratio": 0.00023089355806972986,
+                "pin_num": 30
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 0,
+                "net_ratio": 0.0,
+                "pin_num": 31
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 2,
+                "net_ratio": 0.0004617871161394597,
+                "pin_num": 32
+            },
+            {
+                "inst_num": 0,
+                "inst_ratio": 0.0,
+                "net_num": 89,
+                "net_ratio": 0.020549526668205958,
+                "pin_num": "> 32"
+            }
+        ]
+    }
+}

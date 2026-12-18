@@ -1,0 +1,39 @@
+{
+    "PDK": "ics55",
+    "Design": "NPC_standalone",
+    "Top module": "NPC_standalone",
+    "Die": {
+        "Size": [
+            234.8,
+            235.0
+        ],
+        "Area": 55178.0
+    },
+    "Core": {
+        "Size": [
+            230.8,
+            231.0
+        ],
+        "Area": 53314.8,
+        "Bounding box": "(2 , 2) (232.8 , 233.0)",
+        "Utilitization": 0.3,
+        "Margin": [
+            2,
+            2
+        ],
+        "Aspect ratio": 0.9991489361702128
+    },
+    "Max fanout": 32,
+    "Target density": 0.2,
+    "Target overflow": 0.1,
+    "Global right padding": 0,
+    "Cell padding x": 300,
+    "Routability opt flag": 1,
+    "Clock": "clock",
+    "Frequency max [MHz]": 50,
+    "Bottom layer": "MET2",
+    "Top layer": "MET5",
+    "PDK Root": "/home/utg/icsprout55-pdk",
+    "Design Tool": "backend",
+    "description": ""
+}

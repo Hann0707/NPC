@@ -1,0 +1,117 @@
+{
+    "schema_version": 1,
+    "tool": "ecc",
+    "step": "sta",
+    "design": "NPC_standalone",
+    "near_fail_slack_ns": 0.05,
+    "source_files": [
+        "feature/MAX_125/Cworst/timing_paths.json",
+        "feature/MAX_125/RCworst/timing_paths.json",
+        "feature/MIN_m40/Cbest/timing_paths.json",
+        "feature/MIN_m40/Cworst/timing_paths.json",
+        "feature/MIN_m40/RCbest/timing_paths.json",
+        "feature/MIN_m40/RCworst/timing_paths.json",
+        "feature/ML_125/Cbest/timing_paths.json",
+        "feature/ML_125/Cworst/timing_paths.json",
+        "feature/ML_125/RCbest/timing_paths.json",
+        "feature/ML_125/RCworst/timing_paths.json",
+        "feature/TYP_25/TYPICAL/timing_paths.json",
+        "feature/WCL_m40/Cworst/timing_paths.json",
+        "feature/WCL_m40/RCworst/timing_paths.json"
+    ],
+    "artifact_paths": [
+        {
+            "corner": "MAX_125/Cworst",
+            "report_dir": "report/MAX_125/Cworst",
+            "feature_dir": "feature/MAX_125/Cworst",
+            "qor_summary_file": "feature/MAX_125/Cworst/qor_summary.json",
+            "timing_paths_file": "feature/MAX_125/Cworst/timing_paths.json"
+        },
+        {
+            "corner": "MAX_125/RCworst",
+            "report_dir": "report/MAX_125/RCworst",
+            "feature_dir": "feature/MAX_125/RCworst",
+            "qor_summary_file": "feature/MAX_125/RCworst/qor_summary.json",
+            "timing_paths_file": "feature/MAX_125/RCworst/timing_paths.json"
+        },
+        {
+            "corner": "MIN_m40/Cbest",
+            "report_dir": "report/MIN_m40/Cbest",
+            "feature_dir": "feature/MIN_m40/Cbest",
+            "qor_summary_file": "feature/MIN_m40/Cbest/qor_summary.json",
+            "timing_paths_file": "feature/MIN_m40/Cbest/timing_paths.json"
+        },
+        {
+            "corner": "MIN_m40/Cworst",
+            "report_dir": "report/MIN_m40/Cworst",
+            "feature_dir": "feature/MIN_m40/Cworst",
+            "qor_summary_file": "feature/MIN_m40/Cworst/qor_summary.json",
+            "timing_paths_file": "feature/MIN_m40/Cworst/timing_paths.json"
+        },
+        {
+            "corner": "MIN_m40/RCbest",
+            "report_dir": "report/MIN_m40/RCbest",
+            "feature_dir": "feature/MIN_m40/RCbest",
+            "qor_summary_file": "feature/MIN_m40/RCbest/qor_summary.json",
+            "timing_paths_file": "feature/MIN_m40/RCbest/timing_paths.json"
+        },
+        {
+            "corner": "MIN_m40/RCworst",
+            "report_dir": "report/MIN_m40/RCworst",
+            "feature_dir": "feature/MIN_m40/RCworst",
+            "qor_summary_file": "feature/MIN_m40/RCworst/qor_summary.json",
+            "timing_paths_file": "feature/MIN_m40/RCworst/timing_paths.json"
+        },
+        {
+            "corner": "ML_125/Cbest",
+            "report_dir": "report/ML_125/Cbest",
+            "feature_dir": "feature/ML_125/Cbest",
+            "qor_summary_file": "feature/ML_125/Cbest/qor_summary.json",
+            "timing_paths_file": "feature/ML_125/Cbest/timing_paths.json"
+        },
+        {
+            "corner": "ML_125/Cworst",
+            "report_dir": "report/ML_125/Cworst",
+            "feature_dir": "feature/ML_125/Cworst",
+            "qor_summary_file": "feature/ML_125/Cworst/qor_summary.json",
+            "timing_paths_file": "feature/ML_125/Cworst/timing_paths.json"
+        },
+        {
+            "corner": "ML_125/RCbest",
+            "report_dir": "report/ML_125/RCbest",
+            "feature_dir": "feature/ML_125/RCbest",
+            "qor_summary_file": "feature/ML_125/RCbest/qor_summary.json",
+            "timing_paths_file": "feature/ML_125/RCbest/timing_paths.json"
+        },
+        {
+            "corner": "ML_125/RCworst",
+            "report_dir": "report/ML_125/RCworst",
+            "feature_dir": "feature/ML_125/RCworst",
+            "qor_summary_file": "feature/ML_125/RCworst/qor_summary.json",
+            "timing_paths_file": "feature/ML_125/RCworst/timing_paths.json"
+        },
+        {
+            "corner": "TYP_25/TYPICAL",
+            "report_dir": "report/TYP_25/TYPICAL",
+            "feature_dir": "feature/TYP_25/TYPICAL",
+            "qor_summary_file": "feature/TYP_25/TYPICAL/qor_summary.json",
+            "timing_paths_file": "feature/TYP_25/TYPICAL/timing_paths.json"
+        },
+        {
+            "corner": "WCL_m40/Cworst",
+            "report_dir": "report/WCL_m40/Cworst",
+            "feature_dir": "feature/WCL_m40/Cworst",
+            "qor_summary_file": "feature/WCL_m40/Cworst/qor_summary.json",
+            "timing_paths_file": "feature/WCL_m40/Cworst/timing_paths.json"
+        },
+        {
+            "corner": "WCL_m40/RCworst",
+            "report_dir": "report/WCL_m40/RCworst",
+            "feature_dir": "feature/WCL_m40/RCworst",
+            "qor_summary_file": "feature/WCL_m40/RCworst/qor_summary.json",
+            "timing_paths_file": "feature/WCL_m40/RCworst/timing_paths.json"
+        }
+    ],
+    "missing_corners": [],
+    "issues": []
+}

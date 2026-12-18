@@ -1,0 +1,232 @@
+{
+    "rcx": {
+        "spef_file_count": 9,
+        "expected_corner_count": 9,
+        "missing_corner_count": 0,
+        "output_def_exists": 1,
+        "output_gds_exists": 1,
+        "electrical_summary": {
+            "schema_version": 1,
+            "parsed_corner_count": 9,
+            "parse_failure_count": 0,
+            "corners": [
+                {
+                    "corner": "Cbest_125C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 9675.300523,
+                    "coupling_capacitance_count": 130408,
+                    "coupling_capacitance_ff": 12493.902694,
+                    "total_capacitance_ff": 22169.203217,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 261074.534618
+                },
+                {
+                    "corner": "Cbest_m40C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 9675.300523,
+                    "coupling_capacitance_count": 130408,
+                    "coupling_capacitance_ff": 12493.902694,
+                    "total_capacitance_ff": 22169.203217,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 168337.773567
+                },
+                {
+                    "corner": "Cworst_125C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 13090.893922,
+                    "coupling_capacitance_count": 130468,
+                    "coupling_capacitance_ff": 13722.60792,
+                    "total_capacitance_ff": 26813.501842,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 252153.246953
+                },
+                {
+                    "corner": "Cworst_m40C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 13090.893922,
+                    "coupling_capacitance_count": 130468,
+                    "coupling_capacitance_ff": 13722.60792,
+                    "total_capacitance_ff": 26813.501842,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 165929.887409
+                },
+                {
+                    "corner": "RCbest_125C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 10637.326124,
+                    "coupling_capacitance_count": 130408,
+                    "coupling_capacitance_ff": 14101.532586,
+                    "total_capacitance_ff": 24738.85871,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 200658.008849
+                },
+                {
+                    "corner": "RCbest_m40C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 10637.326124,
+                    "coupling_capacitance_count": 130408,
+                    "coupling_capacitance_ff": 14101.532586,
+                    "total_capacitance_ff": 24738.85871,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 137351.277345
+                },
+                {
+                    "corner": "RCworst_125C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 10770.193525,
+                    "coupling_capacitance_count": 130698,
+                    "coupling_capacitance_ff": 12092.03544,
+                    "total_capacitance_ff": 22862.228965,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 331688.928349
+                },
+                {
+                    "corner": "RCworst_m40C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 10770.193525,
+                    "coupling_capacitance_count": 130698,
+                    "coupling_capacitance_ff": 12092.03544,
+                    "total_capacitance_ff": 22862.228965,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 203333.077933
+                },
+                {
+                    "corner": "TYPICAL_25C",
+                    "net_count": 4415,
+                    "ground_capacitance_count": 84031,
+                    "ground_capacitance_ff": 10825.769363,
+                    "coupling_capacitance_count": 130408,
+                    "coupling_capacitance_ff": 13018.668092,
+                    "total_capacitance_ff": 23844.437455,
+                    "resistance_count": 83504,
+                    "total_resistance_ohm": 202488.608888
+                }
+            ],
+            "parse_failures": [],
+            "worst_total_capacitance_ff": 26813.501842,
+            "worst_coupling_capacitance_ff": 14101.532586,
+            "worst_total_resistance_ohm": 331688.928349
+        },
+        "signoff_metrics": {
+            "schema_version": 1,
+            "coverage": {
+                "status": "pass",
+                "expected_count": 9,
+                "available_count": 9,
+                "missing_count": 0,
+                "unparseable_count": 0,
+                "missing_corners": [],
+                "unparseable_corners": []
+            },
+            "rc_corners": [
+                {
+                    "rc_corner": "Cbest_125C",
+                    "label": "Cbest_125C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 22169.203217,
+                    "coupling_capacitance_ff": 12493.902694,
+                    "total_resistance_ohm": 261074.534618
+                },
+                {
+                    "rc_corner": "Cbest_m40C",
+                    "label": "Cbest_m40C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 22169.203217,
+                    "coupling_capacitance_ff": 12493.902694,
+                    "total_resistance_ohm": 168337.773567
+                },
+                {
+                    "rc_corner": "Cworst_125C",
+                    "label": "Cworst_125C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 26813.501842,
+                    "coupling_capacitance_ff": 13722.60792,
+                    "total_resistance_ohm": 252153.246953
+                },
+                {
+                    "rc_corner": "Cworst_m40C",
+                    "label": "Cworst_m40C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 26813.501842,
+                    "coupling_capacitance_ff": 13722.60792,
+                    "total_resistance_ohm": 165929.887409
+                },
+                {
+                    "rc_corner": "RCbest_125C",
+                    "label": "RCbest_125C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 24738.85871,
+                    "coupling_capacitance_ff": 14101.532586,
+                    "total_resistance_ohm": 200658.008849
+                },
+                {
+                    "rc_corner": "RCbest_m40C",
+                    "label": "RCbest_m40C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 24738.85871,
+                    "coupling_capacitance_ff": 14101.532586,
+                    "total_resistance_ohm": 137351.277345
+                },
+                {
+                    "rc_corner": "RCworst_125C",
+                    "label": "RCworst_125C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 22862.228965,
+                    "coupling_capacitance_ff": 12092.03544,
+                    "total_resistance_ohm": 331688.928349
+                },
+                {
+                    "rc_corner": "RCworst_m40C",
+                    "label": "RCworst_m40C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 22862.228965,
+                    "coupling_capacitance_ff": 12092.03544,
+                    "total_resistance_ohm": 203333.077933
+                },
+                {
+                    "rc_corner": "TYPICAL_25C",
+                    "label": "TYPICAL_25C",
+                    "availability": "available",
+                    "reason": null,
+                    "total_capacitance_ff": 23844.437455,
+                    "coupling_capacitance_ff": 13018.668092,
+                    "total_resistance_ohm": 202488.608888
+                }
+            ],
+            "parasitic_envelope": {
+                "status": "pass",
+                "worst_total_capacitance_ff": 26813.501842,
+                "worst_coupling_capacitance_ff": 14101.532586,
+                "worst_total_resistance_ohm": 331688.928349
+            }
+        }
+    },
+    "run": {
+        "state": "Success",
+        "runtime_seconds": 7.882,
+        "peak_memory_mb": 407.434
+    },
+    "constraints": {
+        "sdc": {
+            "availability": "available",
+            "sha256": "550154a17cc8b663c69d2d1840cf15973786b9b996fc353bc0832a81a90583c5",
+            "size_bytes": 254
+        }
+    }
+}

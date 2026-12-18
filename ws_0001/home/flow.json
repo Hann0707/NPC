@@ -1,0 +1,100 @@
+{
+    "steps": [
+        {
+            "name": "Floorplan",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:1",
+            "peak memory (mb)": 274.594,
+            "info": {}
+        },
+        {
+            "name": "fixFanout",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:1",
+            "peak memory (mb)": 161.113,
+            "info": {}
+        },
+        {
+            "name": "place",
+            "tool": "dreamplace",
+            "state": "Success",
+            "runtime": "0:0:51",
+            "peak memory (mb)": 1661.645,
+            "info": {}
+        },
+        {
+            "name": "CTS",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:22",
+            "peak memory (mb)": 984.57,
+            "info": {}
+        },
+        {
+            "name": "legalization",
+            "tool": "dreamplace",
+            "state": "Success",
+            "runtime": "0:0:2",
+            "peak memory (mb)": 141.23,
+            "info": {}
+        },
+        {
+            "name": "route",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:11",
+            "peak memory (mb)": 0.004,
+            "info": {}
+        },
+        {
+            "name": "drc",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:4",
+            "peak memory (mb)": 521.688,
+            "info": {}
+        },
+        {
+            "name": "lvs",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:3",
+            "peak memory (mb)": 153.723,
+            "info": {}
+        },
+        {
+            "name": "filler",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:3",
+            "peak memory (mb)": 41.195,
+            "info": {}
+        },
+        {
+            "name": "RCX",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:7",
+            "peak memory (mb)": 407.434,
+            "info": {}
+        },
+        {
+            "name": "sta",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:5:0",
+            "peak memory (mb)": 326.172,
+            "info": {}
+        },
+        {
+            "name": "Harden",
+            "tool": "ecc",
+            "state": "Success",
+            "runtime": "0:0:13",
+            "peak memory (mb)": 683.648,
+            "info": {}
+        }
+    ]
+}

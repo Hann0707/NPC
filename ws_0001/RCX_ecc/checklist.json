@@ -1,0 +1,124 @@
+{
+    "schema_version": 3,
+    "kind": "signoff_checklist",
+    "checker_revision": "signoff-v1",
+    "generated_at": "2026-11-28T19:03:41.075595Z",
+    "status": "ready",
+    "summary": {
+        "passed": 3,
+        "blocked": 0,
+        "attention": 0,
+        "unavailable": 0
+    },
+    "checklist": [
+        {
+            "id": "quality.rcx.corner_coverage",
+            "step": "RCX",
+            "category": "quality_gate",
+            "owner": "qor",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "RCX corner coverage",
+            "summary": "rcx_expected_corner_count=9 (required > 0); rcx_spef_file_count=9 (required == 9); rcx_missing_corner_count=0 (required == 0)",
+            "source": {
+                "kind": "qor_gate",
+                "path": "RCX_ecc/analysis/qor_summary.json",
+                "gate_id": "qor.rcx.corner_coverage"
+            },
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "RCX_ecc/feature/RCX.step.json",
+                    "selector": "/rcx/expected_corner_count"
+                },
+                {
+                    "kind": "feature",
+                    "path": "RCX_ecc/feature/RCX.step.json",
+                    "selector": "/rcx/spef_file_count"
+                },
+                {
+                    "kind": "feature",
+                    "path": "RCX_ecc/feature/RCX.step.json",
+                    "selector": "/rcx/signoff_metrics/coverage/missing_count"
+                }
+            ]
+        },
+        {
+            "id": "quality.rcx.spef_parse_health",
+            "step": "RCX",
+            "category": "quality_gate",
+            "owner": "qor",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "RCX SPEF integrity",
+            "summary": "rcx_spef_parse_failure_count=0 (required == 0)",
+            "source": {
+                "kind": "qor_gate",
+                "path": "RCX_ecc/analysis/qor_summary.json",
+                "gate_id": "qor.rcx.spef_parse_health"
+            },
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "RCX_ecc/feature/RCX.step.json",
+                    "selector": "/rcx/signoff_metrics/coverage/unparseable_count"
+                }
+            ]
+        },
+        {
+            "id": "artifact.rcx.spef_outputs",
+            "step": "RCX",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "RCX SPEF outputs",
+            "summary": "9 current SPEF output files are present.",
+            "source": {
+                "kind": "output",
+                "path": "RCX_ecc/output"
+            },
+            "evidence": [
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_Cbest_125C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_Cbest_m40C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_Cworst_125C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_Cworst_m40C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_RCbest_125C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_RCbest_m40C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_RCworst_125C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_RCworst_m40C.spef"
+                },
+                {
+                    "kind": "output",
+                    "path": "RCX_ecc/output/NPC_standalone_TYPICAL_25C.spef"
+                }
+            ]
+        }
+    ]
+}

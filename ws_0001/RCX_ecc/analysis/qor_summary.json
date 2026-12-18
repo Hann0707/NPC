@@ -1,0 +1,112 @@
+{
+    "schema_version": 4,
+    "analysis_revision": "quality-gates-v4",
+    "tool": "ecc",
+    "step": "RCX",
+    "design": "NPC_standalone",
+    "analysis_status": "valid",
+    "quality_status": "pass",
+    "metric_count": 20,
+    "dimensions": {
+        "area_cost": {
+            "metric_count": 7
+        },
+        "routability_physical": {
+            "metric_count": 2
+        },
+        "runtime": {
+            "metric_count": 2
+        },
+        "clock_robustness_dfm": {
+            "metric_count": 9
+        }
+    },
+    "gates": [
+        {
+            "id": "qor.rcx.corner_coverage",
+            "title": "RCX corner coverage",
+            "state": "pass",
+            "blocking": true,
+            "metrics": [
+                {
+                    "id": "rcx_expected_corner_count",
+                    "actual": 9,
+                    "operator": ">",
+                    "expected": 0,
+                    "source": {
+                        "kind": "feature",
+                        "path": "feature/RCX.step.json",
+                        "selector": "/rcx/expected_corner_count"
+                    }
+                },
+                {
+                    "id": "rcx_spef_file_count",
+                    "actual": 9,
+                    "operator": "==",
+                    "expected": 9,
+                    "source": {
+                        "kind": "feature",
+                        "path": "feature/RCX.step.json",
+                        "selector": "/rcx/spef_file_count"
+                    }
+                },
+                {
+                    "id": "rcx_missing_corner_count",
+                    "actual": 0,
+                    "operator": "==",
+                    "expected": 0,
+                    "source": {
+                        "kind": "feature",
+                        "path": "feature/RCX.step.json",
+                        "selector": "/rcx/signoff_metrics/coverage/missing_count"
+                    }
+                }
+            ],
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "feature/RCX.step.json",
+                    "selector": "/rcx/expected_corner_count"
+                },
+                {
+                    "kind": "feature",
+                    "path": "feature/RCX.step.json",
+                    "selector": "/rcx/spef_file_count"
+                },
+                {
+                    "kind": "feature",
+                    "path": "feature/RCX.step.json",
+                    "selector": "/rcx/signoff_metrics/coverage/missing_count"
+                }
+            ]
+        },
+        {
+            "id": "qor.rcx.spef_parse_health",
+            "title": "RCX SPEF integrity",
+            "state": "pass",
+            "blocking": true,
+            "metrics": [
+                {
+                    "id": "rcx_spef_parse_failure_count",
+                    "actual": 0,
+                    "operator": "==",
+                    "expected": 0,
+                    "source": {
+                        "kind": "feature",
+                        "path": "feature/RCX.step.json",
+                        "selector": "/rcx/signoff_metrics/coverage/unparseable_count"
+                    }
+                }
+            ],
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "feature/RCX.step.json",
+                    "selector": "/rcx/signoff_metrics/coverage/unparseable_count"
+                }
+            ]
+        }
+    ],
+    "missing_metrics": [],
+    "metrics_file": "qor_metrics.json"
+}

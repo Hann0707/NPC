@@ -1,0 +1,340 @@
+{
+    "schema_version": 3,
+    "kind": "signoff_checklist",
+    "checker_revision": "signoff-v1",
+    "generated_at": "2026-11-28T19:03:41.227307Z",
+    "status": "ready",
+    "summary": {
+        "passed": 5,
+        "blocked": 0,
+        "attention": 0,
+        "unavailable": 0
+    },
+    "checklist": [
+        {
+            "id": "quality.sta.setup_closed",
+            "step": "sta",
+            "category": "quality_gate",
+            "owner": "qor",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "STA setup closure",
+            "summary": "sta_setup_wns=8.783 (required >= 0); sta_setup_tns=0 (required >= 0); sta_setup_violation_count=0 (required == 0)",
+            "source": {
+                "kind": "qor_gate",
+                "path": "sta_ecc/analysis/qor_summary.json",
+                "gate_id": "qor.sta.setup_closed"
+            },
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MAX_125/Cworst/qor_summary.json",
+                    "selector": "/summary/setup/wns"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MAX_125/Cworst/qor_summary.json",
+                    "selector": "/summary/setup/tns"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/sta.step.json",
+                    "selector": "/sta/signoff_metrics/setup/violation_count"
+                }
+            ]
+        },
+        {
+            "id": "quality.sta.hold_closed",
+            "step": "sta",
+            "category": "quality_gate",
+            "owner": "qor",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "STA hold closure",
+            "summary": "sta_hold_wns=0.089 (required >= 0); sta_hold_tns=0 (required >= 0); sta_hold_violation_count=0 (required == 0)",
+            "source": {
+                "kind": "qor_gate",
+                "path": "sta_ecc/analysis/qor_summary.json",
+                "gate_id": "qor.sta.hold_closed"
+            },
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/RCworst/qor_summary.json",
+                    "selector": "/summary/hold/wns"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MAX_125/Cworst/qor_summary.json",
+                    "selector": "/summary/hold/tns"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/sta.step.json",
+                    "selector": "/sta/signoff_metrics/hold/violation_count"
+                }
+            ]
+        },
+        {
+            "id": "report.sta.timing_reports",
+            "step": "sta",
+            "category": "report",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "STA timing reports",
+            "summary": "26 required STA reports are present for 13 configured corners.",
+            "source": {
+                "kind": "report",
+                "path": "sta_ecc/report"
+            },
+            "evidence": [
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MAX_125/Cworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MAX_125/Cworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MAX_125/RCworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MAX_125/RCworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/WCL_m40/Cworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/WCL_m40/Cworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/WCL_m40/RCworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/WCL_m40/RCworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/TYP_25/TYPICAL/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/TYP_25/TYPICAL/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/Cworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/Cworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/RCworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/RCworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/Cbest/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/Cbest/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/RCbest/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/MIN_m40/RCbest/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/Cworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/Cworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/RCworst/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/RCworst/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/Cbest/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/Cbest/timing_max.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/RCbest/qor_summary.rpt"
+                },
+                {
+                    "kind": "report",
+                    "path": "sta_ecc/report/ML_125/RCbest/timing_max.rpt"
+                }
+            ]
+        },
+        {
+            "id": "artifact.sta.corner_summaries",
+            "step": "sta",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "STA structured corner summaries",
+            "summary": "13 valid STA corner summaries are present.",
+            "source": {
+                "kind": "feature",
+                "path": "sta_ecc/feature"
+            },
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MAX_125/Cworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MAX_125/RCworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/WCL_m40/Cworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/WCL_m40/RCworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/TYP_25/TYPICAL/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/Cworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/RCworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/Cbest/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/RCbest/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/Cworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/RCworst/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/Cbest/qor_summary.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/RCbest/qor_summary.json"
+                }
+            ]
+        },
+        {
+            "id": "artifact.sta.timing_paths",
+            "step": "sta",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "STA structured timing paths",
+            "summary": "13 valid STA timing-path artifacts are present.",
+            "source": {
+                "kind": "feature",
+                "path": "sta_ecc/feature"
+            },
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MAX_125/Cworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MAX_125/RCworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/WCL_m40/Cworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/WCL_m40/RCworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/TYP_25/TYPICAL/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/Cworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/RCworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/Cbest/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/MIN_m40/RCbest/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/Cworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/RCworst/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/Cbest/timing_paths.json"
+                },
+                {
+                    "kind": "feature",
+                    "path": "sta_ecc/feature/ML_125/RCbest/timing_paths.json"
+                }
+            ]
+        }
+    ]
+}

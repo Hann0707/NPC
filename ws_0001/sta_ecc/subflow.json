@@ -1,0 +1,19 @@
+{
+    "path": "/home/utg/ysyx-workbench/NPC/ws_0001/sta_ecc/subflow.json",
+    "steps": [
+        {
+            "name": "load data",
+            "state": "Success",
+            "runtime": "0:0:0",
+            "peak memory (mb)": 0.0,
+            "info": {}
+        },
+        {
+            "name": "run sta",
+            "state": "Success",
+            "runtime": "0:4:57",
+            "peak memory (mb)": 0,
+            "info": {}
+        }
+    ]
+}

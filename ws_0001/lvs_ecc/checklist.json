@@ -1,0 +1,143 @@
+{
+    "schema_version": 3,
+    "kind": "signoff_checklist",
+    "checker_revision": "signoff-v1",
+    "generated_at": "2026-11-28T19:03:40.972108Z",
+    "status": "ready",
+    "summary": {
+        "passed": 6,
+        "blocked": 0,
+        "attention": 0,
+        "unavailable": 0
+    },
+    "checklist": [
+        {
+            "id": "quality.lvs.clean",
+            "step": "lvs",
+            "category": "quality_gate",
+            "owner": "qor",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "Final LVS clean",
+            "summary": "lvs_count=0 (required == 0)",
+            "source": {
+                "kind": "qor_gate",
+                "path": "lvs_ecc/analysis/qor_summary.json",
+                "gate_id": "qor.lvs.clean"
+            },
+            "evidence": [
+                {
+                    "kind": "feature",
+                    "path": "lvs_ecc/feature/lvs.step.json",
+                    "selector": "/violations"
+                }
+            ]
+        },
+        {
+            "id": "artifact.lvs.def",
+            "step": "lvs",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "LVS DEF",
+            "summary": "Current output is present and non-empty.",
+            "source": {
+                "kind": "output",
+                "path": "lvs_ecc/output/NPC_standalone_lvs.def.gz"
+            },
+            "evidence": [
+                {
+                    "kind": "output",
+                    "path": "lvs_ecc/output/NPC_standalone_lvs.def.gz"
+                }
+            ]
+        },
+        {
+            "id": "artifact.lvs.verilog",
+            "step": "lvs",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "LVS Verilog",
+            "summary": "Current output is present and non-empty.",
+            "source": {
+                "kind": "output",
+                "path": "lvs_ecc/output/NPC_standalone_lvs.v.gz"
+            },
+            "evidence": [
+                {
+                    "kind": "output",
+                    "path": "lvs_ecc/output/NPC_standalone_lvs.v.gz"
+                }
+            ]
+        },
+        {
+            "id": "artifact.lvs.gds",
+            "step": "lvs",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "LVS GDS",
+            "summary": "Current output is present and non-empty.",
+            "source": {
+                "kind": "output",
+                "path": "lvs_ecc/output/NPC_standalone_lvs.gds"
+            },
+            "evidence": [
+                {
+                    "kind": "output",
+                    "path": "lvs_ecc/output/NPC_standalone_lvs.gds"
+                }
+            ]
+        },
+        {
+            "id": "artifact.lvs.report",
+            "step": "lvs",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "LVS report",
+            "summary": "Current output is present and non-empty.",
+            "source": {
+                "kind": "output",
+                "path": "lvs_ecc/report/lvs.rpt"
+            },
+            "evidence": [
+                {
+                    "kind": "output",
+                    "path": "lvs_ecc/report/lvs.rpt"
+                }
+            ]
+        },
+        {
+            "id": "artifact.lvs.json",
+            "step": "lvs",
+            "category": "artifact",
+            "owner": "checklist",
+            "policy": "block",
+            "state": "pass",
+            "blocked": false,
+            "title": "LVS JSON",
+            "summary": "Current output is present and non-empty.",
+            "source": {
+                "kind": "output",
+                "path": "lvs_ecc/feature/lvs.step.json"
+            },
+            "evidence": [
+                {
+                    "kind": "output",
+                    "path": "lvs_ecc/feature/lvs.step.json"
+                }
+            ]
+        }
+    ]
+}
