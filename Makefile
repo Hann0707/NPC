@@ -48,3 +48,23 @@ clean:
 	rm -rf obj_dir build
 
 .PHONY: sim run clean
+
+IVERILOG_DIR := obj_dir/iverilog
+NPC_STANDALONE_RTL ?= $(HOME)/ecc/NPC_wangbiao/rtl/NPC_standalone.v
+IMAGE ?= ../am-kernels/tests/cpu-tests/build/dummy-minirv-npc.bin
+IVERILOG_RTL := iverilog_test/iverilog_npc.v $(NPC_STANDALONE_RTL) \
+                $(addprefix vsrc/,$(addsuffix .v,NPC IFU IDU EXU LSU WBU regfile))
+
+$(IVERILOG_DIR):
+	mkdir -p "$@"
+
+$(IVERILOG_DIR)/pmem_read.vpi: csrc/pmem_read.c | $(IVERILOG_DIR)
+	cd "$(IVERILOG_DIR)" && iverilog-vpi "$(abspath $<)"
+
+$(IVERILOG_DIR)/npc_test.vvp: $(IVERILOG_RTL) | $(IVERILOG_DIR)
+	iverilog -g2012 -s iverilog_top -o "$@" $^
+
+iverilog-run: $(IVERILOG_DIR)/pmem_read.vpi $(IVERILOG_DIR)/npc_test.vvp
+	vvp -M"$(IVERILOG_DIR)" -m pmem_read "$(IVERILOG_DIR)/npc_test.vvp" "+image=$(IMAGE)"
+
+.PHONY: iverilog-run

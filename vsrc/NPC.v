@@ -26,7 +26,7 @@ module NPC #(
     output [1:0]  next_state
 );
 
-// 内部信号保留原名；CPU 对外接口采用 SoC 规范。
+
 wire clk = clock;
 wire rst = reset;
 reg [63:0] clkcycle;

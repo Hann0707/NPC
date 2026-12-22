@@ -21,7 +21,7 @@ module LSU #(
     output lsu_send_ok
 );
 
-// 这是 CPU 内部的测试允许条件，不是存储器的 ready 信号。
+
 reg [7:0] lsu_lfsr;
 always @(posedge clk) begin
     if (rst)
@@ -35,9 +35,9 @@ assign lsu_send_ok = (RANDOM_DELAY == 0) || (lsu_lfsr[1:0] == 2'b00);
 
 wire [1:0] byte_off = mem_addr[1:0];
 
-// ---------- load ----------
+
 wire [31:0] word_data = lsu_rdata;
-wire [7:0]  byte_data = word_data[byte_off * 8 +: 8];
+wire [7:0]  byte_data = word_data[byte_off * 8 +: 8];//可变起始位置 开始8位
 
 wire [31:0] load_data = size ? word_data :
                         (mem_unsigned ? {24'b0, byte_data}
@@ -48,13 +48,11 @@ assign mem_rdata_o = mem_read ? load_data : 32'b0;
 
 
 
-//waddr 按 4 字节对齐，
-// wdata 的第 i 个字节对应 wmask 的第 i 位。
-// 所以 sb 要先把数据左移到正确的字节车道。
+
 wire [31:0] store_data = size ? mem_wdata : (mem_wdata << (byte_off * 8));
 wire [7:0]  store_mask = size ? 8'h0F : (8'h01 << byte_off);
 
-// IDU 当前只支持 byte 和 word；半字编码留给未来的指令支持。
+
 assign lsu_size  = size ? 2'b10 : 2'b00;
 assign lsu_addr  = mem_addr;
 assign lsu_wdata = store_data;
